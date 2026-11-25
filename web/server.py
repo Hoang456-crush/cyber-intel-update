@@ -334,6 +334,8 @@ async def cleanup_background_tasks(app):
 def create_app():
     app = web.Application()
     app.router.add_get("/", handle_index)
+    app.router.add_get("/manifest.json", lambda r: web.FileResponse(BASE_DIR / "web" / "manifest.json"))
+    app.router.add_get("/sw.js", lambda r: web.FileResponse(BASE_DIR / "web" / "sw.js"))
     app.router.add_get("/api/data", handle_get_data)
     app.router.add_post("/api/sync", handle_sync)
     app.router.add_get("/api/reports", handle_list_reports)
