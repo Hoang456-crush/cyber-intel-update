@@ -52,6 +52,14 @@ jobs:
           git add .agents/skills/daily-security-digest/cache/ reports/index.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore(intel): auto-update daily intelligence [skip ci]" && git push origin main)
 
+      - name: 🔔 Send Telegram & Discord Notification (Optional)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python scripts/notify.py || true
+
       - name: ⚙️ Configure GitHub Pages
         uses: actions/configure-pages@v5
 

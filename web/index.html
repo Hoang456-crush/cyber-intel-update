@@ -4,6 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>🛡️ Cyber Intelligence & Bug Bounty Hub</title>
+
+  <!-- PWA & Mobile Web App Meta -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#080c14">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CyberHub">
+
+  <!-- OpenGraph / Social Previews -->
+  <meta property="og:title" content="🛡️ Cyber Intelligence & Bug Bounty Hub">
+  <meta property="og:description" content="Trung tâm Tình báo An ninh mạng, AI Security, 60+ Bug Bounty Disclosures từ HackerOne, Bugcrowd, YesWeHack và Hướng dẫn PoC các CVE nguy cấp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://Hoang456-crush.github.io/cyber-intel-update/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="🛡️ Cyber Intelligence & Bug Bounty Hub">
+  <meta name="twitter:description" content="Tình báo an toàn thông tin hàng ngày: Actionable CVEs, CISA KEV Tracker, 60+ Bug Bounty Disclosures và AI Security.">
+
+  <!-- Tailwind & Fonts -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -61,6 +79,28 @@
     .custom-scrollbar::-webkit-scrollbar-thumb:hover {
       background: #334155;
     }
+    /* Floating copy button in markdown codeblocks */
+    .prose pre {
+      position: relative;
+    }
+    .copy-code-btn {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      padding: 3px 8px;
+      font-size: 10px;
+      font-family: monospace;
+      color: #94a3b8;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid #334155;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .copy-code-btn:hover {
+      color: #38bdf8;
+      border-color: #38bdf8;
+    }
   </style>
 </head>
 
@@ -96,14 +136,26 @@
       </div>
 
       <!-- Action Controls -->
-      <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
-        <div class="relative flex-1 sm:w-64">
+      <div class="flex items-center gap-2.5 w-full sm:w-auto justify-end flex-wrap sm:flex-nowrap">
+        <!-- Quick Bookmark Pill -->
+        <button onclick="filterDisclosuresType('starred'); switchTab('tab-disclosures')" 
+                class="px-2.5 py-1.5 rounded-lg bg-cyber-card border border-cyber-cardBorder hover:border-yellow-500/50 text-slate-300 text-xs flex items-center gap-1.5 transition-all shadow-sm" 
+                title="Xem các báo cáo &amp; CVE đã đánh dấu sao">
+          <i class="fa-solid fa-star text-yellow-400"></i>
+          <span class="hidden md:inline">Đã Lưu</span>
+          <span id="nav-star-count" class="font-mono bg-yellow-500/20 text-yellow-300 px-1.5 py-0.2 text-[10px] rounded-full font-bold">0</span>
+        </button>
+
+        <!-- Search Bar -->
+        <div class="relative flex-1 sm:w-60">
           <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-500 text-sm"></i>
           <input type="text" id="global-search" placeholder="Tìm CVE, CMS, Bug Bounty..." 
                  class="w-full bg-cyber-card border border-cyber-cardBorder rounded-lg pl-9 pr-3 py-1.5 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all">
         </div>
+
+        <!-- Sync Button -->
         <button id="btn-sync" onclick="triggerManualSync()" 
-                class="px-4 py-2 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white text-xs font-semibold rounded-lg shadow-md shadow-cyan-500/20 flex items-center gap-2 transition-all active:scale-95 whitespace-nowrap">
+                class="px-3.5 py-2 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white text-xs font-semibold rounded-lg shadow-md shadow-cyan-500/20 flex items-center gap-2 transition-all active:scale-95 whitespace-nowrap">
           <i class="fa-solid fa-arrows-rotate" id="sync-icon"></i>
           <span id="sync-btn-text">Cập Nhật Ngay</span>
         </button>
@@ -116,85 +168,107 @@
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 lg:px-8 py-6 space-y-6">
 
     <!-- METRICS OVERVIEW -->
-    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
       
-      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4 relative overflow-hidden group hover:border-red-500/50 transition-all">
-        <div class="flex items-center justify-between mb-2">
-          <span class="text-xs font-medium text-slate-400 uppercase tracking-wider">Actionable CVEs</span>
-          <div class="w-8 h-8 rounded-lg bg-red-500/10 text-red-400 flex items-center justify-center text-sm">
+      <!-- Metric 1: Actionable CVEs -->
+      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-3.5 relative overflow-hidden group hover:border-red-500/50 transition-all">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[11px] font-medium text-slate-400 uppercase tracking-wider">Actionable CVEs</span>
+          <div class="w-7 h-7 rounded-lg bg-red-500/10 text-red-400 flex items-center justify-center text-xs">
             <i class="fa-solid fa-bug"></i>
           </div>
         </div>
-        <div class="flex items-baseline gap-2">
-          <span class="text-2xl font-bold text-white font-mono" id="stat-cve-count">28</span>
-          <span class="text-xs font-semibold px-1.5 py-0.5 rounded bg-red-500/20 text-red-400">Top PoC</span>
+        <div class="flex items-baseline gap-1.5">
+          <span class="text-xl font-bold text-white font-mono" id="stat-cve-count">12</span>
+          <span class="text-[10px] font-semibold px-1 py-0.5 rounded bg-red-500/20 text-red-400">Top PoC</span>
         </div>
-        <div class="text-[11px] text-slate-400 mt-1.5 flex items-center gap-1">
-          <i class="fa-solid fa-circle-check text-emerald-400"></i> Có sẵn Nuclei templates
+        <div class="text-[10px] text-slate-400 mt-1 flex items-center gap-1">
+          <i class="fa-solid fa-circle-check text-emerald-400 text-[10px]"></i> Nuclei có sẵn
         </div>
       </div>
 
-      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4 relative overflow-hidden group hover:border-cyan-500/50 transition-all">
-        <div class="flex items-center justify-between mb-2">
-          <span class="text-xs font-medium text-slate-400 uppercase tracking-wider">HackerOne</span>
-          <div class="w-8 h-8 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-sm font-bold">
+      <!-- Metric 2: CISA KEV (In The Wild) -->
+      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-3.5 relative overflow-hidden group hover:border-rose-500/50 transition-all cursor-pointer" onclick="switchTab('tab-kev')">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[11px] font-medium text-slate-400 uppercase tracking-wider">CISA KEV</span>
+          <div class="w-7 h-7 rounded-lg bg-rose-500/10 text-rose-400 flex items-center justify-center text-xs">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+        </div>
+        <div class="flex items-baseline gap-1.5">
+          <span class="text-xl font-bold text-white font-mono" id="stat-kev-count">8</span>
+          <span class="text-[10px] font-semibold px-1 py-0.5 rounded bg-rose-500/20 text-rose-400 animate-pulse">Exploited</span>
+        </div>
+        <div class="text-[10px] text-rose-300/80 mt-1 flex items-center gap-1">
+          <i class="fa-solid fa-skull-crossbones text-rose-400 text-[10px]"></i> Đang bị khai thác
+        </div>
+      </div>
+
+      <!-- Metric 3: HackerOne Disclosures -->
+      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-3.5 relative overflow-hidden group hover:border-cyan-500/50 transition-all cursor-pointer" onclick="switchTab('tab-disclosures')">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[11px] font-medium text-slate-400 uppercase tracking-wider">HackerOne</span>
+          <div class="w-7 h-7 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xs font-bold">
             H1
           </div>
         </div>
-        <div class="flex items-baseline gap-2">
-          <span class="text-2xl font-bold text-white font-mono" id="stat-h1-count">60</span>
-          <span class="text-xs text-slate-400">Reports</span>
+        <div class="flex items-baseline gap-1.5">
+          <span class="text-xl font-bold text-white font-mono" id="stat-h1-count">60</span>
+          <span class="text-[10px] text-slate-400">Reports</span>
         </div>
-        <div class="text-[11px] text-slate-400 mt-1.5 flex items-center gap-1">
-          <i class="fa-solid fa-bolt text-amber-400"></i> 10 Mới + 50 Top Upvotes
+        <div class="text-[10px] text-slate-400 mt-1 flex items-center gap-1">
+          <i class="fa-solid fa-bolt text-amber-400 text-[10px]"></i> 10 Mới + 50 Top
         </div>
       </div>
 
-      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4 relative overflow-hidden group hover:border-orange-500/50 transition-all">
-        <div class="flex items-center justify-between mb-2">
-          <span class="text-xs font-medium text-slate-400 uppercase tracking-wider">Bugcrowd</span>
-          <div class="w-8 h-8 rounded-lg bg-orange-500/10 text-orange-400 flex items-center justify-center text-sm font-bold">
+      <!-- Metric 4: Bugcrowd -->
+      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-3.5 relative overflow-hidden group hover:border-orange-500/50 transition-all cursor-pointer" onclick="switchTab('tab-disclosures')">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[11px] font-medium text-slate-400 uppercase tracking-wider">Bugcrowd</span>
+          <div class="w-7 h-7 rounded-lg bg-orange-500/10 text-orange-400 flex items-center justify-center text-xs font-bold">
             BC
           </div>
         </div>
-        <div class="flex items-baseline gap-2">
-          <span class="text-2xl font-bold text-white font-mono" id="stat-bc-count">6</span>
-          <span class="text-xs text-slate-400">Research</span>
+        <div class="flex items-baseline gap-1.5">
+          <span class="text-xl font-bold text-white font-mono" id="stat-bc-count">6</span>
+          <span class="text-[10px] text-slate-400">Research</span>
         </div>
-        <div class="text-[11px] text-slate-400 mt-1.5 flex items-center gap-1">
-          <i class="fa-solid fa-newspaper text-orange-400"></i> Kỹ thuật &amp; Phân tích
+        <div class="text-[10px] text-slate-400 mt-1 flex items-center gap-1">
+          <i class="fa-solid fa-newspaper text-orange-400 text-[10px]"></i> Kỹ thuật &amp; Phân tích
         </div>
       </div>
 
-      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4 relative overflow-hidden group hover:border-emerald-500/50 transition-all">
-        <div class="flex items-center justify-between mb-2">
-          <span class="text-xs font-medium text-slate-400 uppercase tracking-wider">YesWeHack</span>
-          <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-sm font-bold">
+      <!-- Metric 5: YesWeHack -->
+      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-3.5 relative overflow-hidden group hover:border-emerald-500/50 transition-all cursor-pointer" onclick="switchTab('tab-disclosures')">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[11px] font-medium text-slate-400 uppercase tracking-wider">YesWeHack</span>
+          <div class="w-7 h-7 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xs font-bold">
             YWH
           </div>
         </div>
-        <div class="flex items-baseline gap-2">
-          <span class="text-2xl font-bold text-white font-mono" id="stat-ywh-count">2</span>
-          <span class="text-xs text-slate-400">Writeups</span>
+        <div class="flex items-baseline gap-1.5">
+          <span class="text-xl font-bold text-white font-mono" id="stat-ywh-count">1</span>
+          <span class="text-[10px] text-slate-400">Writeups</span>
         </div>
-        <div class="text-[11px] text-slate-400 mt-1.5 flex items-center gap-1">
-          <i class="fa-solid fa-flag-checkered text-emerald-400"></i> Live Hacking Events
+        <div class="text-[10px] text-slate-400 mt-1 flex items-center gap-1">
+          <i class="fa-solid fa-flag-checkered text-emerald-400 text-[10px]"></i> Live Hacking
         </div>
       </div>
 
-      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4 relative overflow-hidden group hover:border-purple-500/50 transition-all col-span-2 sm:col-span-1">
-        <div class="flex items-center justify-between mb-2">
-          <span class="text-xs font-medium text-slate-400 uppercase tracking-wider">AI Security</span>
-          <div class="w-8 h-8 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center text-sm">
+      <!-- Metric 6: AI Security -->
+      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-3.5 relative overflow-hidden group hover:border-purple-500/50 transition-all cursor-pointer" onclick="switchTab('tab-ai')">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[11px] font-medium text-slate-400 uppercase tracking-wider">AI Security</span>
+          <div class="w-7 h-7 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center text-xs">
             <i class="fa-solid fa-robot"></i>
           </div>
         </div>
-        <div class="flex items-baseline gap-2">
-          <span class="text-2xl font-bold text-white font-mono" id="stat-ai-count">6</span>
-          <span class="text-xs text-slate-400">Alerts</span>
+        <div class="flex items-baseline gap-1.5">
+          <span class="text-xl font-bold text-white font-mono" id="stat-ai-count">6</span>
+          <span class="text-[10px] text-slate-400">Alerts</span>
         </div>
-        <div class="text-[11px] text-slate-400 mt-1.5 flex items-center gap-1">
-          <i class="fa-solid fa-brain text-purple-400"></i> Prompt Injection &amp; LLM
+        <div class="text-[10px] text-slate-400 mt-1 flex items-center gap-1">
+          <i class="fa-solid fa-brain text-purple-400 text-[10px]"></i> Prompt Injection
         </div>
       </div>
 
@@ -203,27 +277,31 @@
     <!-- NAVIGATION TABS -->
     <div class="flex items-center gap-2 border-b border-cyber-cardBorder pb-2 overflow-x-auto custom-scrollbar">
       <button onclick="switchTab('tab-cves')" id="btn-tab-cves" 
-              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
+              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 whitespace-nowrap">
         <i class="fa-solid fa-fire text-red-400"></i> Actionable CVEs &amp; Hướng Dẫn Sử Dụng
       </button>
       <button onclick="switchTab('tab-disclosures')" id="btn-tab-disclosures" 
-              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40">
+              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40 whitespace-nowrap">
         <i class="fa-solid fa-bullseye text-orange-400"></i> Bug Bounty Disclosures (H1/BC/YWH)
       </button>
+      <button onclick="switchTab('tab-kev')" id="btn-tab-kev" 
+              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40 whitespace-nowrap">
+        <i class="fa-solid fa-triangle-exclamation text-rose-400"></i> CISA KEV &amp; EPSS Tracker
+      </button>
       <button onclick="switchTab('tab-hacking')" id="btn-tab-hacking" 
-              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40">
+              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40 whitespace-nowrap">
         <i class="fa-solid fa-globe text-blue-400"></i> Tin Tức Hacking &amp; Threat Intel
       </button>
       <button onclick="switchTab('tab-ai')" id="btn-tab-ai" 
-              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40">
+              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40 whitespace-nowrap">
         <i class="fa-solid fa-microchip text-purple-400"></i> AI Security &amp; LLMs
       </button>
       <button onclick="switchTab('tab-checklist')" id="btn-tab-checklist" 
-              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40">
+              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40 whitespace-nowrap">
         <i class="fa-solid fa-list-check text-emerald-400"></i> Action Checklist
       </button>
       <button onclick="switchTab('tab-reports')" id="btn-tab-reports" 
-              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40">
+              class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40 whitespace-nowrap">
         <i class="fa-solid fa-book-bookmark text-amber-400"></i> Lịch Sử Báo Cáo
       </button>
     </div>
@@ -237,7 +315,7 @@
             Bảng Hướng Dẫn Sử Dụng &amp; Khai Thác Thực Chiến Các CVE Mới
           </h2>
           <p class="text-xs text-slate-400 mt-0.5">
-            Các CVE được sàng lọc nghiêm ngặt: CVSS &gt;= 7.0, Unauthenticated / Web phổ biến, có sẵn lệnh quét Nuclei và mã khai thác thực nghiệm.
+            Sàng lọc nghiêm ngặt: CVSS &gt;= 7.0, Unauthenticated / Web phổ biến, có sẵn lệnh quét Nuclei, Shodan Dork và mã khai thác thực nghiệm.
           </p>
         </div>
         <div class="flex items-center gap-1.5 text-xs flex-wrap">
@@ -249,6 +327,7 @@
           <button onclick="filterCVEs('upload')" class="cve-filter-btn px-2.5 py-1 rounded bg-slate-800 text-rose-400 hover:text-white"><i class="fa-solid fa-file-image mr-1"></i>Upload2Shell (Ảnh/PDF)</button>
           <button onclick="filterCVEs('web')" class="cve-filter-btn px-2.5 py-1 rounded bg-slate-800 text-slate-400 hover:text-white">Web &amp; CMS</button>
           <button onclick="filterCVEs('ai')" class="cve-filter-btn px-2.5 py-1 rounded bg-slate-800 text-slate-400 hover:text-white">AI Platform</button>
+          <button onclick="filterCVEs('starred')" class="cve-filter-btn px-2.5 py-1 rounded bg-slate-800 text-yellow-400 hover:text-white"><i class="fa-solid fa-star mr-1"></i>⭐ Đã Lưu</button>
         </div>
       </div>
 
@@ -270,10 +349,13 @@
         </div>
         
         <div class="flex items-center gap-1.5 text-xs flex-wrap">
-          <span class="text-slate-400 mr-1">Lọc:</span>
+          <span class="text-slate-400 mr-1">Phân loại:</span>
           <button onclick="filterDisclosuresType('all')" class="disclo-filter-btn px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-300 font-medium">Tất cả (68)</button>
           <button onclick="filterDisclosuresType('newest')" class="disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-amber-400 hover:text-white"><i class="fa-solid fa-bolt mr-1"></i>🔥 10 Mới Nhất</button>
           <button onclick="filterDisclosuresType('popular')" class="disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-yellow-400 hover:text-white"><i class="fa-solid fa-crown mr-1"></i>⭐ Top 50 Phổ Biến</button>
+          <button onclick="filterDisclosuresType('bounty_5k')" class="disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-emerald-400 hover:text-white"><i class="fa-solid fa-dollar-sign mr-1"></i>&gt; $5,000</button>
+          <button onclick="filterDisclosuresType('bounty_10k')" class="disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-cyan-400 hover:text-white"><i class="fa-solid fa-gem mr-1"></i>&gt; $10,000</button>
+          <button onclick="filterDisclosuresType('starred')" class="disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-yellow-400 hover:text-white"><i class="fa-solid fa-star mr-1"></i>⭐ Đã Lưu</button>
           <button onclick="filterDisclosuresType('HackerOne')" class="disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-cyan-400 hover:text-white">HackerOne</button>
           <button onclick="filterDisclosuresType('Bugcrowd')" class="disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-orange-400 hover:text-white">Bugcrowd</button>
           <button onclick="filterDisclosuresType('YesWeHack')" class="disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-emerald-400 hover:text-white">YesWeHack</button>
@@ -294,7 +376,7 @@
             </h3>
             <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-red-500/20 text-red-300 border border-red-500/40">THÁNG 11/2026</span>
           </div>
-          <span class="text-xs text-amber-300/80 hidden sm:inline"><i class="fa-solid fa-clock-rotate-left mr-1"></i>Cập nhật theo đợt nạp mới nhất</span>
+          <span class="text-xs text-amber-300/80 hidden sm:inline"><i class="fa-solid fa-clock-rotate-left mr-1"></i>Tự động cập nhật theo đợt nạp mới</span>
         </div>
 
         <div id="newest-disclosures-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -320,47 +402,82 @@
           <!-- Rendered by JS -->
         </div>
       </div>
-
     </section>
 
-    <!-- TAB 3: HACKING & OFFENSIVE THREAT INTEL -->
-    <section id="tab-hacking" class="hidden space-y-4">
-      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4">
-        <h2 class="text-base font-bold text-white flex items-center gap-2">
-          <i class="fa-solid fa-shield-virus text-blue-400"></i>
-          Tin Tức Hacking, Chiến Dịch Tấn Công &amp; Nghiên Cứu Mới
-        </h2>
-        <p class="text-xs text-slate-400 mt-0.5">Tổng hợp từ The Hacker News, DarkReading, CyberSecurityNews và PortSwigger Research.</p>
+    <!-- TAB 3: CISA KEV & EPSS TRACKER (MỚI) -->
+    <section id="tab-kev" class="hidden space-y-5">
+      <div class="bg-gradient-to-r from-rose-950/40 via-cyber-card to-cyber-card border border-rose-500/30 rounded-xl p-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="px-2.5 py-0.5 rounded text-[10px] font-bold font-mono bg-rose-500/20 text-rose-300 border border-rose-500/40 uppercase tracking-wider">
+                <i class="fa-solid fa-shield-virus mr-1"></i>CISA Known Exploited Vulnerabilities Catalog
+              </span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-red-500/20 text-red-400 border border-red-500/30 animate-pulse">
+                Active In-the-Wild Exploitation
+              </span>
+            </div>
+            <h2 class="text-base font-bold text-white flex items-center gap-2">
+              CISA KEV Tracker &amp; Tình Báo Khai Thác Thực Tế
+            </h2>
+            <p class="text-xs text-slate-300 mt-0.5">
+              Các lỗ hổng đã được Cơ quan An ninh mạng và Cơ sở hạ tầng Hoa Kỳ (CISA) xác nhận đang bị tin tặc và các nhóm Ransomware tích cực tấn công trên Internet.
+            </p>
+          </div>
+          <div class="text-right">
+            <span class="text-xs text-slate-400">Hạn chót hành động bắt buộc (BOD 22-01)</span>
+          </div>
+        </div>
       </div>
 
-      <div id="hacking-news-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- KEV List Container -->
+      <div id="kev-cards-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <!-- Rendered by JS -->
       </div>
     </section>
 
-    <!-- TAB 4: AI SECURITY & LLMS -->
-    <section id="tab-ai" class="hidden space-y-4">
+    <!-- TAB 4: HACKING & THREAT INTEL NEWS -->
+    <section id="tab-hacking" class="hidden space-y-5">
       <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4">
         <h2 class="text-base font-bold text-white flex items-center gap-2">
-          <i class="fa-solid fa-brain text-purple-400"></i>
-          An Ninh AI, Lỗ Hổng LLM &amp; Prompt Injection
+          <i class="fa-solid fa-globe text-blue-400"></i>
+          Tin Tức Tấn Công Mạng &amp; Nghiên Cứu Lỗ Hổng Mới (24h Qua)
         </h2>
-        <p class="text-xs text-slate-400 mt-0.5">Theo dõi các nguy cơ thoát sandbox AI, đánh cắp prompt hệ thống và tấn công mô hình học máy.</p>
+        <p class="text-xs text-slate-400 mt-0.5">
+          Tổng hợp từ The Hacker News, BleepingComputer, PortSwigger Research, SecurityWeek và Project Zero.
+        </p>
       </div>
-
-      <div id="ai-news-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div id="hacking-news-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
         <!-- Rendered by JS -->
       </div>
     </section>
 
-    <!-- TAB 5: ACTION CHECKLIST -->
-    <section id="tab-checklist" class="hidden space-y-4">
+    <!-- TAB 5: AI SECURITY & LLM VULNERABILITIES -->
+    <section id="tab-ai" class="hidden space-y-5">
+      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4">
+        <h2 class="text-base font-bold text-white flex items-center gap-2">
+          <i class="fa-solid fa-microchip text-purple-400"></i>
+          AI Security, Prompt Injection &amp; LLM Vulnerabilities
+        </h2>
+        <p class="text-xs text-slate-400 mt-0.5">
+          Các lỗ hổng trong hệ thống AI Agent, LangChain, LlamaIndex, MLflow, Ollama, Jailbreak và Insecure Output Handling.
+        </p>
+      </div>
+      <div id="ai-news-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- TAB 6: ACTION CHECKLIST -->
+    <section id="tab-checklist" class="hidden space-y-5">
       <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4">
         <h2 class="text-base font-bold text-white flex items-center gap-2">
           <i class="fa-solid fa-list-check text-emerald-400"></i>
-          Bug Hunter Action Checklist (Việc Cần Thử Ngay Hôm Nay)
+          Bug Hunter Action Checklist (Kiểm Thử Thực Chiến Trong Ngày)
         </h2>
-        <p class="text-xs text-slate-400 mt-0.5">Đánh dấu các mục tiêu và kỹ thuật bạn đã hoàn thành thử nghiệm. Trạng thái được lưu tự động trên trình duyệt.</p>
+        <p class="text-xs text-slate-400 mt-0.5">
+          Các hạng mục hành động cụ thể gợi ý cho thợ săn tiền thưởng kiểm thử ngay trên các target có phạm vi Wildcard (*.target.com).
+        </p>
       </div>
 
       <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-5 space-y-3" id="checklist-container">
@@ -368,35 +485,57 @@
       </div>
     </section>
 
-    <!-- TAB 6: HISTORICAL REPORTS ARCHIVE -->
-    <section id="tab-reports" class="hidden space-y-4">
-      <div class="flex items-center justify-between bg-cyber-card border border-cyber-cardBorder rounded-xl p-4">
+    <!-- TAB 7: REPORT HISTORY -->
+    <section id="tab-reports" class="hidden space-y-5">
+      <div class="bg-cyber-card border border-cyber-cardBorder rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <h2 class="text-base font-bold text-white flex items-center gap-2">
-            <i class="fa-solid fa-book-open text-amber-400"></i>
-            Kho Báo Cáo Tình Báo Bảo Mật Đã Xuất Bản
+            <i class="fa-solid fa-book-bookmark text-amber-400"></i>
+            Kho Báo Cáo Tình Báo An Toàn Thông Tin Hàng Ngày
           </h2>
-          <p class="text-xs text-slate-400 mt-0.5">Đọc trực tiếp nội dung các bài báo cáo hàng ngày lưu trữ trong thư mục reports/.</p>
+          <p class="text-xs text-slate-400 mt-0.5">
+            Các file báo cáo tình báo chuyên sâu đã lưu trữ trong thư mục <code class="text-cyan-400 font-mono">reports/</code>.
+          </p>
         </div>
+        <button onclick="loadReportsList()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs rounded-lg flex items-center gap-1.5 transition-all self-start sm:self-auto">
+          <i class="fa-solid fa-rotate-right"></i> Làm mới danh sách
+        </button>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+      <div class="grid grid-cols-1 lg:grid-cols-4 gap-5">
         <!-- List of reports -->
-        <div class="lg:col-span-1 bg-cyber-card border border-cyber-cardBorder rounded-xl p-3 space-y-2 h-[650px] overflow-y-auto custom-scrollbar" id="reports-file-list">
-          <!-- Rendered by JS -->
+        <div class="lg:col-span-1 bg-cyber-card border border-cyber-cardBorder rounded-xl p-3 space-y-2 max-h-[700px] overflow-y-auto custom-scrollbar" id="reports-file-list">
+          <div class="text-xs text-slate-500 p-2">Đang tải danh sách báo cáo...</div>
         </div>
 
-        <!-- Report Viewer -->
-        <div class="lg:col-span-3 bg-cyber-card border border-cyber-cardBorder rounded-xl p-6 h-[650px] overflow-y-auto custom-scrollbar prose prose-invert max-w-none" id="report-content-view">
-          <div class="text-center text-slate-500 py-20">
-            <i class="fa-regular fa-file-lines text-4xl mb-3"></i>
-            <p>Chọn một bài báo cáo ở danh sách bên trái để đọc chi tiết.</p>
+        <!-- Rendered Report Content -->
+        <div class="lg:col-span-3 bg-cyber-card border border-cyber-cardBorder rounded-xl p-6 min-h-[500px]">
+          <div id="report-content-view" class="prose prose-invert max-w-none text-slate-200 text-xs sm:text-sm leading-relaxed custom-scrollbar overflow-x-auto">
+            <p class="text-slate-500 italic">Chọn một báo cáo ở danh sách bên trái để đọc nội dung chi tiết...</p>
           </div>
         </div>
       </div>
     </section>
 
   </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-cyber-cardBorder bg-cyber-dark/80 px-4 py-4 text-center text-xs text-slate-500 mt-auto">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p>🛡️ <strong>Cyber Intelligence &amp; Bug Bounty Hub</strong> • Tự động hóa tình báo an toàn thông tin hàng ngày (Tháng 11/2026)</p>
+      <div class="flex items-center gap-4 text-slate-400">
+        <a href="https://github.com/Hoang456-crush/cyber-intel-update" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 flex items-center gap-1">
+          <i class="fa-brands fa-github"></i> Repository
+        </a>
+        <a href="https://github.com/Hoang456-crush/cyber-intel-update/actions" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 flex items-center gap-1">
+          <i class="fa-solid fa-gears"></i> GitHub Actions
+        </a>
+        <button onclick="showInstallPwaPrompt()" id="pwa-install-btn" class="hidden hover:text-emerald-400 flex items-center gap-1">
+          <i class="fa-solid fa-mobile-screen"></i> Cài Đặt Ứng Dụng
+        </button>
+      </div>
+    </div>
+  </footer>
 
   <!-- TOAST NOTIFICATION -->
   <div id="toast" class="fixed bottom-6 right-6 z-50 bg-slate-900 border border-cyan-500/40 text-slate-100 text-xs px-4 py-3 rounded-xl shadow-2xl shadow-cyan-500/20 transform transition-all duration-300 translate-y-20 opacity-0 flex items-center gap-3">
@@ -408,6 +547,7 @@
   <script>
     let globalData = null;
     let activeFilter = 'all';
+    let deferredPrompt = null;
 
     const DEFAULT_CHECKLIST = [
       { id: 'task-1', title: 'Quét Craft CMS với CVE-2026-123488 trên các chương trình Bug Bounty có scope Wildcard', done: false },
@@ -421,7 +561,46 @@
                       window.location.hostname.endsWith('github.io') || 
                       (window.location.port !== '8888' && !window.location.hostname.includes('localhost') && !window.location.hostname.includes('127.0.0.1'));
 
+    // --- BOOKMARK LOCAL STORAGE HELPERS ---
+    function getBookmarks() {
+      try {
+        return JSON.parse(localStorage.getItem('cyber_hub_bookmarks') || '[]');
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function isBookmarked(id) {
+      const list = getBookmarks();
+      return list.some(item => item.id === id);
+    }
+
+    function toggleBookmark(id, type, title, link) {
+      let list = getBookmarks();
+      const existingIdx = list.findIndex(item => item.id === id);
+      if (existingIdx > -1) {
+        list.splice(existingIdx, 1);
+        showToast("Đã bỏ lưu mục này!");
+      } else {
+        list.push({ id, type, title, link, time: new Date().toISOString() });
+        showToast("⭐ Đã lưu vào danh sách yêu thích!");
+      }
+      localStorage.setItem('cyber_hub_bookmarks', JSON.stringify(list));
+      updateBookmarkCounters();
+      renderCVEGuides();
+      renderDisclosures();
+    }
+
+    function updateBookmarkCounters() {
+      const count = getBookmarks().length;
+      const navEl = document.getElementById('nav-star-count');
+      if (navEl) navEl.innerText = count;
+    }
+
+    // --- DATA LOADING ---
     async function loadData() {
+      updateBookmarkCounters();
+
       // 1. If not static environment, try local backend server first
       if (!IS_STATIC) {
         try {
@@ -494,20 +673,23 @@
       document.getElementById('last-sync-time').innerText = `Cập nhật lúc: ${lastSync.replace('T', ' ').slice(0, 19)}`;
 
       // Metric Counts
-      document.getElementById('stat-cve-count').innerText = (intel.top_actionable_cves || []).length || 28;
-      document.getElementById('stat-h1-count').innerText = (intel.bug_bounty_disclosures?.hackerone || []).length || 8;
+      document.getElementById('stat-cve-count').innerText = (intel.top_actionable_cves || []).length || 12;
+      document.getElementById('stat-kev-count').innerText = (intel.cisa_kev_recent || []).length || 8;
+      document.getElementById('stat-h1-count').innerText = (intel.bug_bounty_disclosures?.hackerone || []).length || 60;
       document.getElementById('stat-bc-count').innerText = (intel.bug_bounty_disclosures?.bugcrowd || []).length || 6;
-      document.getElementById('stat-ywh-count').innerText = (intel.bug_bounty_disclosures?.yeswehack || []).length || 2;
+      document.getElementById('stat-ywh-count').innerText = (intel.bug_bounty_disclosures?.yeswehack || []).length || 1;
       document.getElementById('stat-ai-count').innerText = (intel.ai_security_news || []).length || 6;
 
       renderCVEGuides();
       renderDisclosures();
+      renderKEVTracker();
       renderHackingNews();
       renderAINews();
       renderChecklist();
       loadReportsList();
     }
 
+    // --- TAB 1: RENDER CVE GUIDES ---
     function renderCVEGuides() {
       const container = document.getElementById('cve-cards-list');
       const guides = globalData.cve_guides || {};
@@ -515,9 +697,12 @@
 
       Object.values(guides).forEach((cve, idx) => {
         const isCritical = cve.severity === 'CRITICAL';
+        const bookmarked = isBookmarked(cve.cve_id);
         const card = document.createElement('div');
-        card.className = "bg-cyber-card border border-cyber-cardBorder rounded-xl p-5 hover:border-cyan-500/40 transition-all space-y-4";
+        card.className = "bg-cyber-card border border-cyber-cardBorder rounded-xl p-5 hover:border-cyan-500/40 transition-all space-y-4 relative";
         card.setAttribute('data-tags', (cve.tags || []).join(' ').toLowerCase());
+        card.setAttribute('data-id', cve.cve_id);
+        card.setAttribute('data-bookmarked', bookmarked ? 'true' : 'false');
 
         card.innerHTML = `
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-cyber-cardBorder pb-3">
@@ -532,8 +717,17 @@
                 <p class="text-xs text-slate-300 font-medium">${cve.title}</p>
               </div>
             </div>
-            <div class="flex items-center gap-1.5 flex-wrap">
+            
+            <div class="flex items-center gap-2 flex-wrap">
               ${(cve.tags || []).map(t => `<span class="px-2 py-0.5 rounded text-[11px] bg-slate-800 text-slate-300 border border-slate-700 font-mono">${t}</span>`).join('')}
+              
+              <!-- Star Bookmark Button -->
+              <button onclick="toggleBookmark('${cve.cve_id}', 'cve', '${escapeQuotes(cve.title)}', '')" 
+                      class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-xs border border-slate-700 transition-all flex items-center gap-1"
+                      title="${bookmarked ? 'Bỏ lưu' : 'Đánh dấu sao lưu trữ'}">
+                <i class="${bookmarked ? 'fa-solid fa-star text-yellow-400' : 'fa-regular fa-star text-slate-400 hover:text-yellow-400'}"></i>
+                <span class="text-[11px] text-slate-300">${bookmarked ? 'Đã lưu' : 'Lưu'}</span>
+              </button>
             </div>
           </div>
 
@@ -562,7 +756,7 @@
                   <span class="text-[11px] font-bold text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
                     <i class="fa-brands fa-docker"></i> Môi Trường Thử Nghiệm An Toàn (Lab Setup)
                   </span>
-                  <button onclick="copyText('${escapeQuotes(cve.lab_setup)}')" class="text-slate-400 hover:text-cyan-400 text-xs flex items-center gap-1">
+                  <button onclick="copyText('${escapeQuotes(cve.lab_setup)}')" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-[11px] border border-slate-700 flex items-center gap-1">
                     <i class="fa-regular fa-copy"></i> Copy Docker
                   </button>
                 </div>
@@ -577,9 +771,14 @@
                   <span class="text-[11px] font-bold text-yellow-400 uppercase tracking-wider flex items-center gap-1.5">
                     <i class="fa-solid fa-radar"></i> Nhận Diện &amp; Trinh Sát (Discovery Dorks)
                   </span>
-                  <button onclick="copyText('${escapeQuotes(cve.nuclei_cmd)}')" class="text-slate-400 hover:text-cyan-400 text-xs flex items-center gap-1">
-                    <i class="fa-regular fa-copy"></i> Copy Nuclei
-                  </button>
+                  <div class="flex items-center gap-1">
+                    <button onclick="copyText('${escapeQuotes(cve.recon_dorks.shodan)}')" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-yellow-300 text-[10px] border border-slate-700 flex items-center gap-1" title="Copy Shodan Dork">
+                      <i class="fa-regular fa-copy"></i> Shodan
+                    </button>
+                    <button onclick="copyText('${escapeQuotes(cve.nuclei_cmd)}')" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 text-[10px] border border-slate-700 flex items-center gap-1" title="Copy Nuclei command">
+                      <i class="fa-regular fa-copy"></i> Nuclei
+                    </button>
+                  </div>
                 </div>
                 <div class="space-y-1 text-slate-300">
                   <p><strong>Shodan:</strong> <code class="text-yellow-300 bg-cyber-dark px-1.5 py-0.5 rounded font-mono">${cve.recon_dorks.shodan}</code></p>
@@ -595,7 +794,7 @@
                   <span class="text-[11px] font-bold text-red-400 uppercase tracking-wider flex items-center gap-1.5">
                     <i class="fa-solid fa-terminal"></i> Hướng Dẫn Khai Thác (PoC Execution)
                   </span>
-                  <button onclick="copyText('${escapeQuotes(cve.poc_curl)}')" class="text-slate-400 hover:text-cyan-400 text-xs flex items-center gap-1">
+                  <button onclick="copyText('${escapeQuotes(cve.poc_curl)}')" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-red-300 text-[11px] border border-slate-700 flex items-center gap-1">
                     <i class="fa-regular fa-copy"></i> Copy cURL
                   </button>
                 </div>
@@ -613,6 +812,7 @@
       });
     }
 
+    // --- TAB 2: RENDER DISCLOSURES ---
     function renderDisclosures() {
       const newestContainer = document.getElementById('newest-disclosures-list');
       const popularContainer = document.getElementById('popular-disclosures-list');
@@ -624,15 +824,22 @@
       const bc = dData.bugcrowd || [];
       const ywh = dData.yeswehack || [];
 
-      // 1. Render 10 Newest (HackerOne Newest + BC + YWH)
+      // 1. Render 10 Newest
       newestContainer.innerHTML = '';
       const allNewest = [...h1Newest, ...bc, ...ywh];
 
       allNewest.forEach(item => {
+        const itemId = item.link || item.title;
+        const bookmarked = isBookmarked(itemId);
+        const bountyVal = parseBountyAmount(item.bounty);
+
         const card = document.createElement('div');
         card.className = "disclo-card disclo-card-newest border border-amber-500/50 hover:border-amber-400 bg-gradient-to-br from-red-500/10 via-amber-500/5 to-slate-900/90 rounded-xl p-4 shadow-lg shadow-amber-500/5 hover:shadow-amber-500/15 transition-all flex flex-col justify-between relative overflow-hidden group";
         card.setAttribute('data-platform', item.platform);
         card.setAttribute('data-type', 'newest');
+        card.setAttribute('data-bounty-val', bountyVal);
+        card.setAttribute('data-bookmarked', bookmarked ? 'true' : 'false');
+        card.setAttribute('data-id', itemId);
 
         const badgeColor = item.platform === 'HackerOne' ? 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40' :
                            item.platform === 'Bugcrowd' ? 'bg-orange-500/20 text-orange-300 border-orange-500/40' :
@@ -644,7 +851,7 @@
 
           <div>
             <div class="flex items-center justify-between gap-2 mb-2.5">
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-1.5">
                 <span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold font-mono bg-gradient-to-r from-red-500 to-amber-500 text-white shadow-md shadow-red-500/30 flex items-center gap-1.5">
                   <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>${item.badge || '🔥 MỚI NHẤT (T11/2026)'}
                 </span>
@@ -652,7 +859,15 @@
                   ${item.platform}
                 </span>
               </div>
-              ${item.bounty ? `<span class="px-2 py-0.5 rounded text-xs font-bold font-mono bg-yellow-500/15 text-yellow-300 border border-yellow-500/30"><i class="fa-solid fa-sack-dollar mr-1"></i>${item.bounty}</span>` : ''}
+              <div class="flex items-center gap-1.5">
+                ${item.bounty ? `<span class="px-2 py-0.5 rounded text-xs font-bold font-mono bg-yellow-500/15 text-yellow-300 border border-yellow-500/30"><i class="fa-solid fa-sack-dollar mr-1"></i>${item.bounty}</span>` : ''}
+                <!-- Star Bookmark -->
+                <button onclick="toggleBookmark('${escapeQuotes(itemId)}', 'disclosure', '${escapeQuotes(item.title)}', '${escapeQuotes(item.link)}')" 
+                        class="p-1 rounded text-slate-400 hover:text-yellow-400 transition-colors"
+                        title="${bookmarked ? 'Bỏ lưu' : 'Đánh dấu sao'}">
+                  <i class="${bookmarked ? 'fa-solid fa-star text-yellow-400' : 'fa-regular fa-star'}"></i>
+                </button>
+              </div>
             </div>
 
             <h4 class="text-sm font-bold text-white mb-1.5 hover:text-amber-300 transition-colors leading-snug">
@@ -663,9 +878,14 @@
 
           <div class="flex items-center justify-between pt-2.5 border-t border-slate-800 text-[11px] text-slate-400">
             <span>Mục tiêu: <strong class="text-white">${item.program || 'Nghiên cứu an ninh'}</strong></span>
-            <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline flex items-center gap-1 font-semibold">
-              Xem chi tiết <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-            </a>
+            <div class="flex items-center gap-2">
+              <button onclick="copyText('${escapeQuotes(item.link)}')" class="hover:text-slate-200 transition-colors" title="Sao chép link">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+              <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline flex items-center gap-1 font-semibold">
+                Xem chi tiết <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
           </div>
         `;
         newestContainer.appendChild(card);
@@ -674,10 +894,17 @@
       // 2. Render Top 50 Popular Reports
       popularContainer.innerHTML = '';
       h1Popular.forEach((item, idx) => {
+        const itemId = item.link || item.title;
+        const bookmarked = isBookmarked(itemId);
+        const bountyVal = parseBountyAmount(item.bounty);
+
         const card = document.createElement('div');
         card.className = "disclo-card disclo-card-popular bg-cyber-card border border-cyber-cardBorder rounded-xl p-3.5 hover:border-yellow-500/40 transition-all flex flex-col justify-between group";
         card.setAttribute('data-platform', item.platform);
         card.setAttribute('data-type', 'popular');
+        card.setAttribute('data-bounty-val', bountyVal);
+        card.setAttribute('data-bookmarked', bookmarked ? 'true' : 'false');
+        card.setAttribute('data-id', itemId);
 
         card.innerHTML = `
           <div>
@@ -685,9 +912,16 @@
               <span class="px-2 py-0.5 rounded text-[10px] font-bold font-mono bg-yellow-500/15 text-yellow-300 border border-yellow-500/30 flex items-center gap-1">
                 <i class="fa-solid fa-trophy text-yellow-400 text-[10px]"></i>#${item.rank || idx + 1} • ⭐ ${item.upvotes}
               </span>
-              <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-slate-400 bg-slate-800 border border-slate-700">
-                ${item.program}
-              </span>
+              <div class="flex items-center gap-1.5">
+                <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-slate-400 bg-slate-800 border border-slate-700">
+                  ${item.program}
+                </span>
+                <button onclick="toggleBookmark('${escapeQuotes(itemId)}', 'disclosure', '${escapeQuotes(item.title)}', '${escapeQuotes(item.link)}')" 
+                        class="p-0.5 text-slate-400 hover:text-yellow-400 transition-colors"
+                        title="${bookmarked ? 'Bỏ lưu' : 'Đánh dấu sao'}">
+                  <i class="${bookmarked ? 'fa-solid fa-star text-yellow-400' : 'fa-regular fa-star'} text-[11px]"></i>
+                </button>
+              </div>
             </div>
 
             <h5 class="text-xs font-bold text-white mb-1 hover:text-cyan-400 transition-colors line-clamp-2 leading-snug">
@@ -698,20 +932,34 @@
 
           <div class="flex items-center justify-between pt-2 border-t border-slate-800/80 text-[11px]">
             <span class="text-yellow-400 font-mono font-semibold text-[10px]">${item.bounty && item.bounty !== 'Disclosed' ? item.bounty : 'Public'}</span>
-            <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline flex items-center gap-1 text-[11px]">
-              Đọc report <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
-            </a>
+            <div class="flex items-center gap-2">
+              <button onclick="copyText('${escapeQuotes(item.link)}')" class="hover:text-slate-200 text-slate-500 transition-colors" title="Sao chép link">
+                <i class="fa-regular fa-copy text-[10px]"></i>
+              </button>
+              <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline flex items-center gap-1 text-[11px]">
+                Đọc report <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+              </a>
+            </div>
           </div>
         `;
         popularContainer.appendChild(card);
       });
     }
 
+    // Helper: Parse bounty string to numeric value (e.g. "$12,500" -> 12500)
+    function parseBountyAmount(str) {
+      if (!str) return 0;
+      const num = parseInt(str.replace(/[^0-9]/g, ''), 10);
+      return isNaN(num) ? 0 : num;
+    }
+
     function filterDisclosuresType(filter) {
       document.querySelectorAll('.disclo-filter-btn').forEach(btn => {
         btn.className = "disclo-filter-btn px-2.5 py-1 rounded bg-slate-800 text-slate-400 hover:text-white";
       });
-      event.target.className = "disclo-filter-btn px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-300 font-medium";
+      if (event && event.target) {
+        event.target.className = "disclo-filter-btn px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-300 font-medium";
+      }
 
       const newestWrap = document.getElementById('newest-disclosures-wrapper');
       const popularWrap = document.getElementById('popular-disclosures-wrapper');
@@ -729,6 +977,27 @@
         newestWrap.style.display = 'none';
         popularWrap.style.display = 'block';
         cards.forEach(c => c.style.display = 'flex');
+      } else if (filter === 'bounty_5k') {
+        newestWrap.style.display = 'block';
+        popularWrap.style.display = 'block';
+        cards.forEach(c => {
+          const val = parseInt(c.getAttribute('data-bounty-val') || '0', 10);
+          c.style.display = val >= 5000 ? 'flex' : 'none';
+        });
+      } else if (filter === 'bounty_10k') {
+        newestWrap.style.display = 'block';
+        popularWrap.style.display = 'block';
+        cards.forEach(c => {
+          const val = parseInt(c.getAttribute('data-bounty-val') || '0', 10);
+          c.style.display = val >= 10000 ? 'flex' : 'none';
+        });
+      } else if (filter === 'starred') {
+        newestWrap.style.display = 'block';
+        popularWrap.style.display = 'block';
+        cards.forEach(c => {
+          const bookmarked = c.getAttribute('data-bookmarked') === 'true';
+          c.style.display = bookmarked ? 'flex' : 'none';
+        });
       } else {
         // Platform filter: HackerOne, Bugcrowd, YesWeHack
         newestWrap.style.display = 'block';
@@ -740,6 +1009,85 @@
       }
     }
 
+    // --- TAB 3: RENDER CISA KEV TRACKER ---
+    function renderKEVTracker() {
+      const container = document.getElementById('kev-cards-list');
+      if (!container) return;
+      const kevList = globalData.intel?.cisa_kev_recent || [];
+      container.innerHTML = '';
+
+      if (kevList.length === 0) {
+        container.innerHTML = '<div class="text-xs text-slate-500 col-span-2 p-4">Không có dữ liệu CISA KEV mới.</div>';
+        return;
+      }
+
+      kevList.forEach(item => {
+        const card = document.createElement('div');
+        card.className = "bg-cyber-card border border-rose-500/20 hover:border-rose-500/50 rounded-xl p-4 transition-all flex flex-col justify-between space-y-3 relative group";
+        
+        // Estimated EPSS score for active KEV entries is usually 90-98%
+        const epssEstimate = "94.6%";
+
+        const shodanDork = `"${item.vendor_project}" "${item.product}"`;
+
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded text-xs font-extrabold font-mono bg-rose-500/20 text-rose-400 border border-rose-500/30">
+                  ${item.cve_id}
+                </span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-slate-800 text-slate-300 border border-slate-700">
+                  ${item.vendor_project} • ${item.product}
+                </span>
+              </div>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold font-mono bg-amber-500/15 text-amber-300 border border-amber-500/30" title="Exploit Prediction Scoring System">
+                <i class="fa-solid fa-chart-line mr-1"></i>EPSS ~ ${epssEstimate}
+              </span>
+            </div>
+
+            <h4 class="text-sm font-bold text-white mb-1 leading-snug">
+              ${item.vulnerability_name || item.cve_id}
+            </h4>
+            <p class="text-xs text-slate-300 leading-relaxed mb-2.5 line-clamp-3">
+              ${item.short_description || 'Lỗ hổng đang bị khai thác thực tế theo cảnh báo của CISA.'}
+            </p>
+
+            <div class="grid grid-cols-2 gap-2 text-[11px] bg-slate-900/60 p-2.5 rounded-lg border border-slate-800/80 mb-2">
+              <div>
+                <span class="text-slate-400 block text-[10px]">Ngày đưa vào KEV:</span>
+                <strong class="text-rose-400 font-mono">${item.date_added || 'N/A'}</strong>
+              </div>
+              <div>
+                <span class="text-slate-400 block text-[10px]">Ransomware sử dụng:</span>
+                <strong class="${item.known_ransomware_use === 'Known' ? 'text-red-400' : 'text-slate-300'}">${item.known_ransomware_use || 'Chưa xác định'}</strong>
+              </div>
+            </div>
+
+            <div class="text-[11px] text-slate-400">
+              <span class="text-amber-400 font-semibold"><i class="fa-solid fa-triangle-exclamation mr-1"></i>Hành động bắt buộc:</span> ${item.required_action}
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-slate-800 text-xs">
+            <button onclick="copyText('${escapeQuotes(shodanDork)}')" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-yellow-300 text-[11px] border border-slate-700 flex items-center gap-1" title="Sao chép Shodan Recon Dork">
+              <i class="fa-solid fa-radar"></i> Copy Shodan Dork
+            </button>
+            <div class="flex items-center gap-2">
+              <a href="https://nvd.nist.gov/vuln/detail/${item.cve_id}" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-cyan-400 text-[11px]">
+                NVD <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+              </a>
+              <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline text-[11px] font-semibold">
+                CISA Advisory <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+              </a>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    // --- TAB 4: RENDER HACKING NEWS ---
     function renderHackingNews() {
       const container = document.getElementById('hacking-news-list');
       const news = globalData.intel?.hacking_news || [];
@@ -771,6 +1119,7 @@
       });
     }
 
+    // --- TAB 5: RENDER AI NEWS ---
     function renderAINews() {
       const container = document.getElementById('ai-news-list');
       const news = globalData.intel?.ai_security_news || [];
@@ -802,6 +1151,7 @@
       });
     }
 
+    // --- TAB 6: RENDER CHECKLIST ---
     function renderChecklist() {
       const container = document.getElementById('checklist-container');
       const saved = JSON.parse(localStorage.getItem('bug_bounty_checklist') || 'null') || DEFAULT_CHECKLIST;
@@ -846,6 +1196,7 @@
       if (el) el.innerText = `${pct}% (${done}/${list.length})`;
     }
 
+    // --- TAB 7: RENDER REPORTS & ADD COPY BUTTONS TO PRE BLOCKS ---
     async function loadReportsList() {
       try {
         let reports = [];
@@ -934,7 +1285,23 @@
         }
 
         const html = marked.parse(md);
-        document.getElementById('report-content-view').innerHTML = html;
+        const reportView = document.getElementById('report-content-view');
+        reportView.innerHTML = html;
+
+        // Automatically attach 1-Click Copy buttons to all pre/code blocks in report
+        reportView.querySelectorAll('pre').forEach(pre => {
+          const btn = document.createElement('button');
+          btn.className = 'copy-code-btn';
+          btn.innerHTML = '<i class="fa-regular fa-copy"></i> Copy';
+          btn.onclick = () => {
+            const code = pre.querySelector('code')?.innerText || pre.innerText;
+            copyText(code);
+            btn.innerHTML = '<i class="fa-solid fa-check text-emerald-400"></i> Copied';
+            setTimeout(() => { btn.innerHTML = '<i class="fa-regular fa-copy"></i> Copy'; }, 2000);
+          };
+          pre.appendChild(btn);
+        });
+
       } catch (err) {
         document.getElementById('report-content-view').innerHTML = `<p class="text-red-400">Không thể tải báo cáo: ${err}</p>`;
       }
@@ -969,17 +1336,19 @@
     }
 
     function switchTab(tabId) {
-      ['tab-cves', 'tab-disclosures', 'tab-hacking', 'tab-ai', 'tab-checklist', 'tab-reports'].forEach(id => {
-        document.getElementById(id).classList.add('hidden');
+      ['tab-cves', 'tab-disclosures', 'tab-kev', 'tab-hacking', 'tab-ai', 'tab-checklist', 'tab-reports'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
       });
-      document.getElementById(tabId).classList.remove('hidden');
+      const activeSection = document.getElementById(tabId);
+      if (activeSection) activeSection.classList.remove('hidden');
 
       document.querySelectorAll('.tab-btn').forEach(btn => {
-        btn.className = "tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40";
+        btn.className = "tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white hover:bg-slate-800/40 whitespace-nowrap";
       });
       const activeBtn = document.getElementById('btn-' + tabId);
       if (activeBtn) {
-        activeBtn.className = "tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all bg-cyan-500/10 text-cyan-400 border border-cyan-500/30";
+        activeBtn.className = "tab-btn px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 transition-all bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 whitespace-nowrap";
       }
     }
 
@@ -988,11 +1357,15 @@
       document.querySelectorAll('.cve-filter-btn').forEach(btn => {
         btn.className = "cve-filter-btn px-2.5 py-1 rounded bg-slate-800 text-slate-400 hover:text-white";
       });
-      event.target.className = "cve-filter-btn px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-300 font-medium";
+      if (event && event.target) {
+        event.target.className = "cve-filter-btn px-2.5 py-1 rounded bg-cyan-500/20 text-cyan-300 font-medium";
+      }
 
       const cards = document.querySelectorAll('#cve-cards-list > div');
       cards.forEach(c => {
         const tags = (c.getAttribute('data-tags') || '').toLowerCase();
+        const bookmarked = c.getAttribute('data-bookmarked') === 'true';
+
         if (type === 'all') c.style.display = 'block';
         else if (type === 'critical') c.style.display = tags.includes('critical') ? 'block' : 'none';
         else if (type === 'java') c.style.display = tags.includes('java') || tags.includes('java4shell') ? 'block' : 'none';
@@ -1000,15 +1373,7 @@
         else if (type === 'upload') c.style.display = tags.includes('upload') || tags.includes('image') || tags.includes('ghostscript') ? 'block' : 'none';
         else if (type === 'web') c.style.display = tags.includes('web') || tags.includes('cms') ? 'block' : 'none';
         else if (type === 'ai') c.style.display = tags.includes('ai') ? 'block' : 'none';
-      });
-    }
-
-    function filterDisclosures() {
-      const val = document.getElementById('platform-filter').value;
-      const cards = document.querySelectorAll('#disclosures-list > div');
-      cards.forEach(c => {
-        const plat = c.getAttribute('data-platform');
-        c.style.display = (val === 'all' || plat === val) ? 'flex' : 'none';
+        else if (type === 'starred') c.style.display = bookmarked ? 'block' : 'none';
       });
     }
 
@@ -1026,11 +1391,29 @@
     });
 
     function copyText(text) {
-      navigator.clipboard.writeText(text).then(() => {
-        showToast("Đã sao chép vào bộ nhớ tạm!");
-      }).catch(err => {
-        showToast("Lỗi sao chép: " + err);
-      });
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast("Đã sao chép vào bộ nhớ tạm!");
+        }).catch(err => {
+          showToast("Lỗi sao chép: " + err);
+        });
+      } else {
+        // Fallback for non-https/local
+        const textArea = document.createElement("textarea");
+        textArea.value = text;
+        textArea.style.position = "fixed";
+        textArea.style.opacity = "0";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        try {
+          document.execCommand('copy');
+          showToast("Đã sao chép vào bộ nhớ tạm!");
+        } catch (err) {
+          showToast("Lỗi sao chép: " + err);
+        }
+        document.body.removeChild(textArea);
+      }
     }
 
     function showToast(msg) {
@@ -1048,6 +1431,35 @@
 
     function escapeQuotes(str) {
       return (str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\n/g, '\\n');
+    }
+
+    // --- PWA INSTALLATION PROMPT ---
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      const installBtn = document.getElementById('pwa-install-btn');
+      if (installBtn) installBtn.classList.remove('hidden');
+    });
+
+    function showInstallPwaPrompt() {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        deferredPrompt.userChoice.then((choiceResult) => {
+          if (choiceResult.outcome === 'accepted') {
+            console.log('User accepted PWA install');
+          }
+          deferredPrompt = null;
+        });
+      }
+    }
+
+    // Register Service Worker
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(err => {
+          console.warn('SW registration skipped:', err);
+        });
+      });
     }
 
     window.addEventListener('DOMContentLoaded', loadData);

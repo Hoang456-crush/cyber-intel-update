@@ -57,13 +57,11 @@ def main():
         shutil.rmtree(dist_dir)
     dist_dir.mkdir(parents=True, exist_ok=True)
 
-    # 3. Copy web/index.html to dist/index.html
-    html_src = web_dir / "index.html"
-    if html_src.exists():
-        shutil.copy2(html_src, dist_dir / "index.html")
-        print(f"[✓] Copied index.html -> {dist_dir / 'index.html'}")
-    else:
-        print(f"[!] Warning: {html_src} not found!", file=sys.stderr)
+    # 3. Copy web assets (index.html, manifest.json, sw.js) to dist/
+    for web_file in web_dir.iterdir():
+        if web_file.is_file():
+            shutil.copy2(web_file, dist_dir / web_file.name)
+            print(f"[✓] Copied web asset: {web_file.name} -> dist/{web_file.name}")
 
     # 4. Copy cache files to dist/cache/
     dist_cache = dist_dir / "cache"
