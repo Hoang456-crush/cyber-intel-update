@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-28T08:38:38.561150+00:00",
+  "collected_at": "2026-11-28T20:42:19.487282+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -3655,6 +3655,13 @@
   },
   "hacking_news": [
     {
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "pub_date": "Sat, 28 Nov 2026 13:38:11 +0530",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
       "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
       "pub_date": "Fri, 27 Nov 2026 22:06:11 +0530",
@@ -3673,13 +3680,6 @@
       "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
       "pub_date": "Fri, 27 Nov 2026 16:02:18 +0530",
       "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "pub_date": "Fri, 27 Nov 2026 14:59:30 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
       "source": "The Hacker News"
     },
     {
@@ -3705,6 +3705,13 @@
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "pub_date": "2026-11-28T17:45:40+00:00",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly,",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "datasette-charts 0.4a0",
       "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
@@ -3738,13 +3745,6 @@
       "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
       "pub_date": "2026-11-25T23:26:32+00:00",
       "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoreti",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "datasette-charts 0.3a0",
-      "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "pub_date": "2026-11-25T18:16:50+00:00",
-      "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build an",
       "source": "Simon Willison AI Research"
     }
   ]
