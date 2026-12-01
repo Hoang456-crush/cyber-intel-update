@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T09:21:59.121415+00:00",
+  "collected_at": "2026-12-01T03:28:31.046276+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -7,7 +7,7 @@
     "hackerone_newest_count": 10,
     "hackerone_popular_count": 50,
     "bugcrowd_articles_count": 6,
-    "yeswehack_articles_count": 0,
+    "yeswehack_articles_count": 1,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
     "total_actionable_cves": 28
@@ -390,6 +390,15 @@
         "title": "Checkmate: What chess teaches us about preemptive security",
         "link": "https://www.bugcrowd.com/blog/checkmate-what-chess-teaches-us-about-preemptive-security/",
         "summary": "Bugcrowd technical article & intelligence: Checkmate: What chess teaches us about preemptive security",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "YesWeHack",
+        "title": "Java4Shell, Orange Tsai scores one for the humans, Sam Curry and Shubham Shah join forces – ethical hacker news roundup",
+        "link": "https://blog.yeswehack.com/news/java4shell-orange-tsai-curry-shah",
+        "summary": "YesWeHack security disclosure & writeup: Java4Shell, Orange Tsai scores one for the humans, Sam Curry and Shubham Shah join forces – ethical hacker news roundup",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3651,60 +3660,77 @@
         "badge": "🔥 MỚI NHẤT (T11/2026)"
       }
     ],
-    "yeswehack": []
+    "yeswehack": [
+      {
+        "platform": "YesWeHack",
+        "title": "Java4Shell, Orange Tsai scores one for the humans, Sam Curry and Shubham Shah join forces – ethical hacker news roundup",
+        "link": "https://blog.yeswehack.com/news/java4shell-orange-tsai-curry-shah",
+        "summary": "YesWeHack security disclosure & writeup: Java4Shell, Orange Tsai scores one for the humans, Sam Curry and Shubham Shah join forces – ethical hacker news roundup",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      }
+    ]
   },
   "hacking_news": [
     {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "pub_date": "Mon, 30 Nov 2026 14:21:11 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "pub_date": "Tue, 01 Dec 2026 07:59:47 +0530",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
       "source": "The Hacker News"
     },
     {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "pub_date": "Mon, 30 Nov 2026 11:16:07 +0530",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "pub_date": "Mon, 30 Nov 2026 23:23:41 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
       "source": "The Hacker News"
     },
     {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "pub_date": "Sat, 28 Nov 2026 13:38:11 +0530",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "pub_date": "Mon, 30 Nov 2026 22:08:52 +0530",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
       "source": "The Hacker News"
     },
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "pub_date": "Fri, 27 Nov 2026 22:06:11 +0530",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "pub_date": "Mon, 30 Nov 2026 21:32:56 +0530",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
       "source": "The Hacker News"
     },
     {
-      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-      "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-      "pub_date": "Fri, 27 Nov 2026 15:27:20 GMT",
-      "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "pub_date": "Mon, 30 Nov 2026 22:09:52 GMT",
+      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
       "source": "DarkReading"
     },
     {
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "pub_date": "Fri, 27 Nov 2026 14:00:00 GMT",
-      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "pub_date": "Mon, 30 Nov 2026 20:48:18 GMT",
+      "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
       "source": "DarkReading"
     },
     {
-      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-      "pub_date": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "summary": "A previously undocumented Iranian threat group called &quot;Volant Manticore&quot; is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "pub_date": "Mon, 30 Nov 2026 19:36:32 GMT",
+      "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
       "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Week Progress",
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "pub_date": "2026-11-30T19:57:27+00:00",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tool",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -3738,13 +3764,6 @@
       "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
       "pub_date": "2026-11-27T23:57:17+00:00",
       "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart p",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "datasette-mcp 0.4",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "pub_date": "2026-11-27T00:26:17+00:00",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
       "source": "Simon Willison AI Research"
     }
   ]
