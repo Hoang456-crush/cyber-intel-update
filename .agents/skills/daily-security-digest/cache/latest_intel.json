@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-02T11:32:17.715513+00:00",
+  "collected_at": "2026-12-03T15:33:01.083752+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -360,6 +360,24 @@
       },
       {
         "platform": "Bugcrowd",
+        "title": "Introducing the Bugcrowd Hacker API",
+        "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
+        "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Introducing Signal: Protect triage speed and reward quality research",
+        "link": "https://www.bugcrowd.com/blog/introducing-signal-protect-triage-speed-and-reward-quality-research/",
+        "summary": "Bugcrowd technical article & intelligence: Introducing Signal: Protect triage speed and reward quality research",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
@@ -372,24 +390,6 @@
         "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
         "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
         "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Months to audit, minutes to breach: Why agency pen testing must go continuous",
-        "link": "https://www.bugcrowd.com/blog/months-to-audit-minutes-to-breach-why-agency-pen-testing-must-go-continuous/",
-        "summary": "Bugcrowd technical article & intelligence: Months to audit, minutes to breach: Why agency pen testing must go continuous",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Checkmate: What chess teaches us about preemptive security",
-        "link": "https://www.bugcrowd.com/blog/checkmate-what-chess-teaches-us-about-preemptive-security/",
-        "summary": "Bugcrowd technical article & intelligence: Checkmate: What chess teaches us about preemptive security",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3625,6 +3625,24 @@
       },
       {
         "platform": "Bugcrowd",
+        "title": "Introducing the Bugcrowd Hacker API",
+        "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
+        "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Introducing Signal: Protect triage speed and reward quality research",
+        "link": "https://www.bugcrowd.com/blog/introducing-signal-protect-triage-speed-and-reward-quality-research/",
+        "summary": "Bugcrowd technical article & intelligence: Introducing Signal: Protect triage speed and reward quality research",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
@@ -3637,24 +3655,6 @@
         "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
         "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
         "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Months to audit, minutes to breach: Why agency pen testing must go continuous",
-        "link": "https://www.bugcrowd.com/blog/months-to-audit-minutes-to-breach-why-agency-pen-testing-must-go-continuous/",
-        "summary": "Bugcrowd technical article & intelligence: Months to audit, minutes to breach: Why agency pen testing must go continuous",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Checkmate: What chess teaches us about preemptive security",
-        "link": "https://www.bugcrowd.com/blog/checkmate-what-chess-teaches-us-about-preemptive-security/",
-        "summary": "Bugcrowd technical article & intelligence: Checkmate: What chess teaches us about preemptive security",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3674,56 +3674,63 @@
   },
   "hacking_news": [
     {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "pub_date": "Wed, 02 Dec 2026 17:00:00 +0530",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "pub_date": "Thu, 03 Dec 2026 19:43:09 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
       "source": "The Hacker News"
     },
     {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "pub_date": "Wed, 02 Dec 2026 14:56:17 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "pub_date": "Thu, 03 Dec 2026 18:04:55 +0530",
+      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even organizations using phishing-resistant MFA can",
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "pub_date": "Wed, 02 Dec 2026 11:52:12 +0530",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "pub_date": "Thu, 03 Dec 2026 17:33:32 +0530",
+      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
       "source": "The Hacker News"
     },
     {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "pub_date": "Tue, 01 Dec 2026 22:20:26 +0530",
-      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "pub_date": "Thu, 03 Dec 2026 15:03:45 +0530",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
       "source": "The Hacker News"
     },
     {
-      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-      "pub_date": "Wed, 02 Dec 2026 07:00:00 GMT",
-      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+      "pub_date": "Thu, 03 Dec 2026 09:00:00 GMT",
+      "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
       "source": "DarkReading"
     },
     {
-      "title": "Canada Spots AI Threats to Government Networks",
-      "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-      "pub_date": "Tue, 01 Dec 2026 21:33:10 GMT",
-      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+      "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+      "pub_date": "Wed, 02 Dec 2026 21:57:23 GMT",
+      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
       "source": "DarkReading"
     },
     {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "pub_date": "Tue, 01 Dec 2026 21:09:18 GMT",
-      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+      "pub_date": "Wed, 02 Dec 2026 20:53:15 GMT",
+      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
       "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Quoting Matthew Prince",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "pub_date": "2026-12-03T05:06:41+00:00",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracl",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
       "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
@@ -3757,13 +3764,6 @@
       "link": "https://simonwillison.net/2026/Dec/1/datasette/",
       "pub_date": "2026-12-01T00:04:32+00:00",
       "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Week Progress",
-      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "pub_date": "2026-11-30T19:57:27+00:00",
-      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tool",
       "source": "Simon Willison AI Research"
     }
   ]
