@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T08:42:45.703282+00:00",
+  "collected_at": "2026-12-05T21:04:14.993985+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -360,24 +360,6 @@
       },
       {
         "platform": "Bugcrowd",
-        "title": "AI penetration testing",
-        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
-        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Introducing the Bugcrowd Hacker API",
-        "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
-        "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
         "title": "Introducing Signal: Protect triage speed and reward quality research",
         "link": "https://www.bugcrowd.com/blog/introducing-signal-protect-triage-speed-and-reward-quality-research/",
         "summary": "Bugcrowd technical article & intelligence: Introducing Signal: Protect triage speed and reward quality research",
@@ -390,6 +372,24 @@
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
+        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
+        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Months to audit, minutes to breach: Why agency pen testing must go continuous",
+        "link": "https://www.bugcrowd.com/blog/months-to-audit-minutes-to-breach-why-agency-pen-testing-must-go-continuous/",
+        "summary": "Bugcrowd technical article & intelligence: Months to audit, minutes to breach: Why agency pen testing must go continuous",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3625,24 +3625,6 @@
       },
       {
         "platform": "Bugcrowd",
-        "title": "AI penetration testing",
-        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
-        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Introducing the Bugcrowd Hacker API",
-        "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
-        "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
         "title": "Introducing Signal: Protect triage speed and reward quality research",
         "link": "https://www.bugcrowd.com/blog/introducing-signal-protect-triage-speed-and-reward-quality-research/",
         "summary": "Bugcrowd technical article & intelligence: Introducing Signal: Protect triage speed and reward quality research",
@@ -3655,6 +3637,24 @@
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
+        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
+        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Months to audit, minutes to breach: Why agency pen testing must go continuous",
+        "link": "https://www.bugcrowd.com/blog/months-to-audit-minutes-to-breach-why-agency-pen-testing-must-go-continuous/",
+        "summary": "Bugcrowd technical article & intelligence: Months to audit, minutes to breach: Why agency pen testing must go continuous",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3674,31 +3674,31 @@
   },
   "hacking_news": [
     {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "pub_date": "Sat, 05 Dec 2026 11:25:22 +0530",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "pub_date": "Sat, 05 Dec 2026 23:42:30 +0530",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
       "source": "The Hacker News"
     },
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "pub_date": "Sat, 05 Dec 2026 11:21:09 +0530",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "pub_date": "Sat, 05 Dec 2026 22:58:53 +0530",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "pub_date": "Fri, 04 Dec 2026 21:46:11 +0530",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "pub_date": "Sat, 05 Dec 2026 16:47:01 +0530",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
       "source": "The Hacker News"
     },
     {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "pub_date": "Fri, 04 Dec 2026 17:32:04 +0530",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "pub_date": "Sat, 05 Dec 2026 16:46:48 +0530",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
       "source": "The Hacker News"
     },
     {
@@ -3709,21 +3709,28 @@
       "source": "DarkReading"
     },
     {
-      "title": "November's Outages Are a Resilience Wake-up Call",
-      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-      "pub_date": "Fri, 04 Dec 2026 16:25:19 GMT",
-      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+      "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "pub_date": "Fri, 04 Dec 2026 18:59:17 GMT",
+      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
       "source": "DarkReading"
     },
     {
-      "title": "Who's Responsible for the AI Agents Running in Your Network?",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-      "pub_date": "Fri, 04 Dec 2026 15:00:00 GMT",
-      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "pub_date": "Fri, 04 Dec 2026 18:15:04 GMT",
+      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
       "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "pub_date": "2026-12-05T18:13:53+00:00",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s ca",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "Quoting Lawrence Lessig",
       "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
@@ -3757,13 +3764,6 @@
       "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
       "pub_date": "2026-12-01T23:59:01+00:00",
       "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. T",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "ty 1.0",
-      "link": "https://simonwillison.net/2026/Dec/1/ty/",
-      "pub_date": "2026-12-01T21:53:09+00:00",
-      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-",
       "source": "Simon Willison AI Research"
     }
   ]
