@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T13:29:50.938787+00:00",
+  "collected_at": "2026-12-05T08:42:45.703282+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -360,6 +360,15 @@
       },
       {
         "platform": "Bugcrowd",
+        "title": "AI penetration testing",
+        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
+        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
         "title": "Introducing the Bugcrowd Hacker API",
         "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
         "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
@@ -381,15 +390,6 @@
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
-        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3625,6 +3625,15 @@
       },
       {
         "platform": "Bugcrowd",
+        "title": "AI penetration testing",
+        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
+        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
         "title": "Introducing the Bugcrowd Hacker API",
         "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
         "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
@@ -3649,15 +3658,6 @@
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
-        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
       }
     ],
     "yeswehack": [
@@ -3674,6 +3674,27 @@
   },
   "hacking_news": [
     {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "pub_date": "Sat, 05 Dec 2026 11:25:22 +0530",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "pub_date": "Sat, 05 Dec 2026 11:21:09 +0530",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "pub_date": "Fri, 04 Dec 2026 21:46:11 +0530",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "source": "The Hacker News"
+    },
+    {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
       "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
       "pub_date": "Fri, 04 Dec 2026 17:32:04 +0530",
@@ -3681,49 +3702,49 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "pub_date": "Fri, 04 Dec 2026 17:06:14 +0530",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "pub_date": "Fri, 04 Dec 2026 16:31:47 +0530",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "pub_date": "Fri, 04 Dec 2026 15:26:39 +0530",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-      "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-      "pub_date": "Thu, 03 Dec 2026 22:51:31 GMT",
-      "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "pub_date": "Fri, 04 Dec 2026 20:39:25 GMT",
+      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
       "source": "DarkReading"
     },
     {
-      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-      "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-      "pub_date": "Thu, 03 Dec 2026 22:27:31 GMT",
-      "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "pub_date": "Fri, 04 Dec 2026 16:25:19 GMT",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
       "source": "DarkReading"
     },
     {
-      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-      "pub_date": "Thu, 03 Dec 2026 21:47:22 GMT",
-      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "pub_date": "Fri, 04 Dec 2026 15:00:00 GMT",
+      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
       "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Quoting Lawrence Lessig",
+      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "pub_date": "2026-12-05T06:14:18+00:00",
+      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t o",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "pub_date": "2026-12-04T23:54:46+00:00",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for P",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "November sponsors-only newsletter",
+      "link": "https://simonwillison.net/2026/Dec/4/november/",
+      "pub_date": "2026-12-04T18:48:52+00:00",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "Quoting Matthew Prince",
       "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
@@ -3743,27 +3764,6 @@
       "link": "https://simonwillison.net/2026/Dec/1/ty/",
       "pub_date": "2026-12-01T21:53:09+00:00",
       "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "pub_date": "2026-12-01T20:48:54+00:00",
-      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to bui",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Quoting Josh Dunsterville",
-      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-      "pub_date": "2026-12-01T16:10:18+00:00",
-      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "datasette 1.0a45",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "pub_date": "2026-12-01T00:04:32+00:00",
-      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
       "source": "Simon Willison AI Research"
     }
   ]
