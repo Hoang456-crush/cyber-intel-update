@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T21:04:14.993985+00:00",
+  "collected_at": "2026-12-06T08:28:34.087520+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -360,6 +360,24 @@
       },
       {
         "platform": "Bugcrowd",
+        "title": "AI penetration testing",
+        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
+        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Introducing the Bugcrowd Hacker API",
+        "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
+        "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
         "title": "Introducing Signal: Protect triage speed and reward quality research",
         "link": "https://www.bugcrowd.com/blog/introducing-signal-protect-triage-speed-and-reward-quality-research/",
         "summary": "Bugcrowd technical article & intelligence: Introducing Signal: Protect triage speed and reward quality research",
@@ -372,24 +390,6 @@
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
-        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Months to audit, minutes to breach: Why agency pen testing must go continuous",
-        "link": "https://www.bugcrowd.com/blog/months-to-audit-minutes-to-breach-why-agency-pen-testing-must-go-continuous/",
-        "summary": "Bugcrowd technical article & intelligence: Months to audit, minutes to breach: Why agency pen testing must go continuous",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3625,6 +3625,24 @@
       },
       {
         "platform": "Bugcrowd",
+        "title": "AI penetration testing",
+        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
+        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Introducing the Bugcrowd Hacker API",
+        "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
+        "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
         "title": "Introducing Signal: Protect triage speed and reward quality research",
         "link": "https://www.bugcrowd.com/blog/introducing-signal-protect-triage-speed-and-reward-quality-research/",
         "summary": "Bugcrowd technical article & intelligence: Introducing Signal: Protect triage speed and reward quality research",
@@ -3637,24 +3655,6 @@
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
-        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Months to audit, minutes to breach: Why agency pen testing must go continuous",
-        "link": "https://www.bugcrowd.com/blog/months-to-audit-minutes-to-breach-why-agency-pen-testing-must-go-continuous/",
-        "summary": "Bugcrowd technical article & intelligence: Months to audit, minutes to breach: Why agency pen testing must go continuous",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3725,6 +3725,20 @@
   ],
   "ai_security_news": [
     {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "pub_date": "2026-12-05T23:57:34+00:00",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "pub_date": "2026-12-05T23:12:52+00:00",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but ",
+      "source": "Simon Willison AI Research"
+    },
+    {
       "title": "Quoting Joint statement from OpenAI and Anthropic",
       "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
       "pub_date": "2026-12-05T18:13:53+00:00",
@@ -3750,20 +3764,6 @@
       "link": "https://simonwillison.net/2026/Dec/4/november/",
       "pub_date": "2026-12-04T18:48:52+00:00",
       "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Quoting Matthew Prince",
-      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "pub_date": "2026-12-03T05:06:41+00:00",
-      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracl",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "pub_date": "2026-12-01T23:59:01+00:00",
-      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. T",
       "source": "Simon Willison AI Research"
     }
   ]
