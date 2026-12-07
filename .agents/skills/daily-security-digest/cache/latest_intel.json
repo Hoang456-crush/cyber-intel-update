@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T21:02:27.051288+00:00",
+  "collected_at": "2026-12-07T09:19:55.521005+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -360,6 +360,15 @@
       },
       {
         "platform": "Bugcrowd",
+        "title": "AI penetration testing",
+        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
+        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
         "title": "Introducing the Bugcrowd Hacker API",
         "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
         "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
@@ -381,15 +390,6 @@
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
-        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3625,6 +3625,15 @@
       },
       {
         "platform": "Bugcrowd",
+        "title": "AI penetration testing",
+        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
+        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
         "title": "Introducing the Bugcrowd Hacker API",
         "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
         "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
@@ -3649,15 +3658,6 @@
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
-        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
-        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
       }
     ],
     "yeswehack": [
@@ -3674,31 +3674,31 @@
   },
   "hacking_news": [
     {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "pub_date": "Mon, 07 Dec 2026 13:58:10 +0530",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "pub_date": "Mon, 07 Dec 2026 11:46:21 +0530",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "pub_date": "Mon, 07 Dec 2026 11:12:14 +0530",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "source": "The Hacker News"
+    },
+    {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
       "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
       "pub_date": "Sat, 05 Dec 2026 23:42:30 +0530",
       "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "pub_date": "Sat, 05 Dec 2026 22:58:53 +0530",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "pub_date": "Sat, 05 Dec 2026 16:47:01 +0530",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "pub_date": "Sat, 05 Dec 2026 16:46:48 +0530",
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
       "source": "The Hacker News"
     },
     {
@@ -3725,6 +3725,20 @@
   ],
   "ai_security_news": [
     {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "pub_date": "2026-12-07T05:33:18+00:00",
+      "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered ",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "pub_date": "2026-12-06T21:40:29+00:00",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more ",
+      "source": "Simon Willison AI Research"
+    },
+    {
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "pub_date": "2026-12-05T23:57:34+00:00",
@@ -3750,20 +3764,6 @@
       "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
       "pub_date": "2026-12-05T06:14:18+00:00",
       "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t o",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "pub_date": "2026-12-04T23:54:46+00:00",
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for P",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "November sponsors-only newsletter",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "pub_date": "2026-12-04T18:48:52+00:00",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news",
       "source": "Simon Willison AI Research"
     }
   ]
