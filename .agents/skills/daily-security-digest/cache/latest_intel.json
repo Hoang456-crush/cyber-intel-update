@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-08T02:44:24.209620+00:00",
+  "collected_at": "2026-12-08T23:53:27.921219+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -7,7 +7,7 @@
     "hackerone_newest_count": 10,
     "hackerone_popular_count": 50,
     "bugcrowd_articles_count": 6,
-    "yeswehack_articles_count": 1,
+    "yeswehack_articles_count": 2,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
     "total_actionable_cves": 28
@@ -360,15 +360,6 @@
       },
       {
         "platform": "Bugcrowd",
-        "title": "AI penetration testing",
-        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
-        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
         "title": "Introducing the Bugcrowd Hacker API",
         "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
         "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
@@ -390,6 +381,24 @@
         "title": "Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
         "link": "https://www.bugcrowd.com/blog/machine-speed-familiar-bugs-what-the-fbis-artex-alert-means-for-defenders/",
         "summary": "Bugcrowd technical article & intelligence: Machine speed, familiar bugs: What the FBI’s ARTEX alert means for defenders",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
+        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
+        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "YesWeHack",
+        "title": "YesWeHack renews contract for Singapore Government Bug Bounty Programme",
+        "link": "https://blog.yeswehack.com/news/yeswehack-renews-contract-singapore-government",
+        "summary": "YesWeHack security disclosure & writeup: YesWeHack renews contract for Singapore Government Bug Bounty Programme",
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
@@ -3625,15 +3634,6 @@
       },
       {
         "platform": "Bugcrowd",
-        "title": "AI penetration testing",
-        "link": "https://www.bugcrowd.com/blog/introducing-ai-penetration-testing/",
-        "summary": "Bugcrowd technical article & intelligence: AI penetration testing",
-        "is_new": true,
-        "is_popular": false,
-        "badge": "🔥 MỚI NHẤT (T11/2026)"
-      },
-      {
-        "platform": "Bugcrowd",
         "title": "Introducing the Bugcrowd Hacker API",
         "link": "https://www.bugcrowd.com/blog/introducing-the-bugcrowd-hacker-api/",
         "summary": "Bugcrowd technical article & intelligence: Introducing the Bugcrowd Hacker API",
@@ -3658,9 +3658,27 @@
         "is_new": true,
         "is_popular": false,
         "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
+      {
+        "platform": "Bugcrowd",
+        "title": "Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
+        "link": "https://www.bugcrowd.com/blog/savant-pathseeker-is-generally-available-agentic-pentesting-you-can-launch-yourself/",
+        "summary": "Bugcrowd technical article & intelligence: Savant Pathseeker is generally available: Agentic pentesting you can launch yourself",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
       }
     ],
     "yeswehack": [
+      {
+        "platform": "YesWeHack",
+        "title": "YesWeHack renews contract for Singapore Government Bug Bounty Programme",
+        "link": "https://blog.yeswehack.com/news/yeswehack-renews-contract-singapore-government",
+        "summary": "YesWeHack security disclosure & writeup: YesWeHack renews contract for Singapore Government Bug Bounty Programme",
+        "is_new": true,
+        "is_popular": false,
+        "badge": "🔥 MỚI NHẤT (T11/2026)"
+      },
       {
         "platform": "YesWeHack",
         "title": "Java4Shell, Orange Tsai scores one for the humans, Sam Curry and Shubham Shah join forces – ethical hacker news roundup",
@@ -3674,56 +3692,70 @@
   },
   "hacking_news": [
     {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "pub_date": "Mon, 07 Dec 2026 23:20:04 +0530",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "pub_date": "Tue, 08 Dec 2026 22:11:03 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
       "source": "The Hacker News"
     },
     {
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "pub_date": "Mon, 07 Dec 2026 21:42:42 +0530",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "pub_date": "Tue, 08 Dec 2026 19:01:48 +0530",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
       "source": "The Hacker News"
     },
     {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "pub_date": "Mon, 07 Dec 2026 19:14:30 +0530",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "pub_date": "Tue, 08 Dec 2026 18:20:20 +0530",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
       "source": "The Hacker News"
     },
     {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "pub_date": "Mon, 07 Dec 2026 18:26:26 +0530",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "pub_date": "Tue, 08 Dec 2026 17:09:46 +0530",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
       "source": "The Hacker News"
     },
     {
-      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-      "pub_date": "Mon, 07 Dec 2026 22:53:21 GMT",
-      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "pub_date": "Tue, 08 Dec 2026 22:35:06 GMT",
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &quot;NemesIIS.&quot;",
       "source": "DarkReading"
     },
     {
-      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-      "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-      "pub_date": "Mon, 07 Dec 2026 21:35:47 GMT",
-      "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "pub_date": "Tue, 08 Dec 2026 21:38:32 GMT",
+      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
       "source": "DarkReading"
     },
     {
-      "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-      "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-      "pub_date": "Mon, 07 Dec 2026 18:20:28 GMT",
-      "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "pub_date": "Tue, 08 Dec 2026 21:19:05 GMT",
+      "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
       "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Earshot: speech to text that stays on your device",
+      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "pub_date": "2026-12-08T22:38:00+00:00",
+      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "Quoting Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "pub_date": "2026-12-08T19:17:25+00:00",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "link": "https://simonwillison.net/2026/Dec/7/llm/",
@@ -3750,20 +3782,6 @@
       "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "pub_date": "2026-12-07T05:33:18+00:00",
       "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered ",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "pub_date": "2026-12-06T21:40:29+00:00",
-      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more ",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "pub_date": "2026-12-05T23:57:34+00:00",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
       "source": "Simon Willison AI Research"
     }
   ]
