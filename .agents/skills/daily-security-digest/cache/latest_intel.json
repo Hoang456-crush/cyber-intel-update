@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-07T09:19:55.521005+00:00",
+  "collected_at": "2026-12-08T02:44:24.209620+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -3674,56 +3674,77 @@
   },
   "hacking_news": [
     {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "pub_date": "Mon, 07 Dec 2026 13:58:10 +0530",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "pub_date": "Mon, 07 Dec 2026 23:20:04 +0530",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
       "source": "The Hacker News"
     },
     {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "pub_date": "Mon, 07 Dec 2026 11:46:21 +0530",
-      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "pub_date": "Mon, 07 Dec 2026 21:42:42 +0530",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
       "source": "The Hacker News"
     },
     {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "pub_date": "Mon, 07 Dec 2026 11:12:14 +0530",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "pub_date": "Mon, 07 Dec 2026 19:14:30 +0530",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
       "source": "The Hacker News"
     },
     {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "pub_date": "Sat, 05 Dec 2026 23:42:30 +0530",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "pub_date": "Mon, 07 Dec 2026 18:26:26 +0530",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
       "source": "The Hacker News"
     },
     {
-      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
-      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-      "pub_date": "Fri, 04 Dec 2026 20:39:25 GMT",
-      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "pub_date": "Mon, 07 Dec 2026 22:53:21 GMT",
+      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
       "source": "DarkReading"
     },
     {
-      "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
-      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-      "pub_date": "Fri, 04 Dec 2026 18:59:17 GMT",
-      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "pub_date": "Mon, 07 Dec 2026 21:35:47 GMT",
+      "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
       "source": "DarkReading"
     },
     {
-      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-      "pub_date": "Fri, 04 Dec 2026 18:15:04 GMT",
-      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+      "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+      "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+      "pub_date": "Mon, 07 Dec 2026 18:20:28 GMT",
+      "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
       "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "pub_date": "2026-12-07T23:57:32+00:00",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display ",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "pub_date": "2026-12-07T21:46:56+00:00",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "datasette-llm 0.3a0",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "pub_date": "2026-12-07T07:03:41+00:00",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . I",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "LLM UI Smells & How to Avoid Them",
       "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
@@ -3743,27 +3764,6 @@
       "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "pub_date": "2026-12-05T23:57:34+00:00",
       "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "datasette-llm 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "pub_date": "2026-12-05T23:12:52+00:00",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but ",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "pub_date": "2026-12-05T18:13:53+00:00",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s ca",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Quoting Lawrence Lessig",
-      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "pub_date": "2026-12-05T06:14:18+00:00",
-      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t o",
       "source": "Simon Willison AI Research"
     }
   ]
