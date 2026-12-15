@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-14T04:05:16.490699+00:00",
+  "collected_at": "2026-12-15T10:30:07.181209+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -3692,56 +3692,63 @@
   },
   "hacking_news": [
     {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "pub_date": "Sun, 13 Dec 2026 11:44:43 +0530",
-      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "pub_date": "Tue, 15 Dec 2026 14:57:30 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
       "source": "The Hacker News"
     },
     {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "pub_date": "Sat, 12 Dec 2026 17:18:35 +0530",
-      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "pub_date": "Tue, 15 Dec 2026 14:16:42 +0530",
+      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
       "source": "The Hacker News"
     },
     {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "pub_date": "Sat, 12 Dec 2026 16:23:27 +0530",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "pub_date": "Mon, 14 Dec 2026 22:31:55 +0530",
+      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
       "source": "The Hacker News"
     },
     {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "pub_date": "Sat, 12 Dec 2026 15:40:06 +0530",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "pub_date": "Mon, 14 Dec 2026 22:22:05 +0530",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
       "source": "The Hacker News"
     },
     {
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-      "pub_date": "Fri, 11 Dec 2026 21:13:30 GMT",
-      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "pub_date": "Mon, 14 Dec 2026 22:32:08 GMT",
+      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
       "source": "DarkReading"
     },
     {
-      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-      "pub_date": "Fri, 11 Dec 2026 18:26:41 GMT",
-      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "pub_date": "Mon, 14 Dec 2026 20:49:59 GMT",
+      "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
       "source": "DarkReading"
     },
     {
-      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-      "pub_date": "Fri, 11 Dec 2026 18:24:17 GMT",
-      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "pub_date": "Mon, 14 Dec 2026 15:33:19 GMT",
+      "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
       "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "pub_date": "2026-12-14T23:01:10+00:00",
+      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed.",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
@@ -3775,13 +3782,6 @@
       "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
       "pub_date": "2026-12-11T22:30:41+00:00",
       "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: G",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "datasette-graphql 3.2a0",
-      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "pub_date": "2026-12-11T21:16:05+00:00",
-      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "source": "Simon Willison AI Research"
     }
   ]
