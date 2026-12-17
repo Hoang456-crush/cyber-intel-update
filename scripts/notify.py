@@ -8,6 +8,7 @@ Safe execution: If credentials are not set, it exits gracefully without error.
 import os
 import sys
 import json
+import datetime
 import urllib.request
 from pathlib import Path
 
@@ -35,14 +36,17 @@ def main():
     actionable_cves = len(intel.get("top_actionable_cves", []))
     h1_count = len(intel.get("bug_bounty_disclosures", {}).get("hackerone", []))
     ai_count = len(intel.get("ai_security_news", []))
-    collected_at = intel.get("collected_at", "")[:16].replace("T", " ")
+    collected_raw = intel.get("collected_at", "")
+    collected_at = collected_raw[:16].replace("T", " ")
+    now_dt = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
+    month_label = f"Tháng {now_dt.month:02d}/{now_dt.year}"
 
     title = "🛡️ [Cyber Intel & Bug Bounty Hub] Cập Nhật Dữ Liệu Mới"
     page_url = "https://Hoang456-crush.github.io/cyber-intel-update/"
     
     msg_lines = [
         f"<b>{title}</b>",
-        f"⏰ <i>Thời gian: {collected_at} (Tháng 11/2026)</i>",
+        f"⏰ <i>Thời gian: {collected_at} ({month_label})</i>",
         "",
         f"🔥 <b>Actionable CVEs (Top PoC):</b> {actionable_cves} lỗ hổng",
         f"🎯 <b>HackerOne Disclosures:</b> {h1_count} báo cáo (10 Mới + 50 Top)",

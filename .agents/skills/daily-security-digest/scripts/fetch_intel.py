@@ -109,8 +109,7 @@ def fetch_cisa_kev(max_entries: int = 8) -> List[Dict[str, Any]]:
     try:
         data = json.loads(raw.decode('utf-8'))
         vulns = data.get('vulnerabilities', [])
-        recent = vulns[-max_entries:]
-        recent.reverse()
+        recent = sorted(vulns, key=lambda x: x.get('dateAdded', ''), reverse=True)[:max_entries]
         results = []
         for v in recent:
             results.append({
@@ -165,8 +164,13 @@ def fetch_nuclei_templates_releases() -> Dict[str, Any]:
         print(f"[!] Error parsing Nuclei release: {e}", file=sys.stderr)
         return {'tag': '', 'cves': []}
 
+def get_current_month_tag() -> str:
+    now_vn = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
+    return f"T{now_vn.month}/{now_vn.year}"
+
 def fetch_hackerone_disclosures() -> Dict[str, Any]:
-    print("[*] Fetching HackerOne disclosures (10 Newest from Late 2026 + 50 Top Popular)...")
+    print("[*] Fetching HackerOne disclosures (10 Newest + 50 Top Popular)...")
+    month_tag = get_current_month_tag()
     url = "https://raw.githubusercontent.com/reddelexc/hackerone-reports/master/data.csv"
     raw = fetch_url(url, timeout=15)
     if not raw:
@@ -210,7 +214,7 @@ def fetch_hackerone_disclosures() -> Dict[str, Any]:
                 **p,
                 'is_new': True,
                 'is_popular': False,
-                'badge': '🔥 MỚI NHẤT (T11/2026)'
+                'badge': f'🔥 MỚI NHẤT ({month_tag})'
             })
 
         # 2. 50 Top Popular Reports: Sort by Upvotes descending (excluding those in newest)
@@ -244,6 +248,7 @@ def fetch_hackerone_disclosures() -> Dict[str, Any]:
 def fetch_bugcrowd_intel(max_items: int = 6) -> List[Dict[str, Any]]:
     print("[*] Fetching Bugcrowd Blog & Research...")
     url = "https://www.bugcrowd.com/blog/"
+    month_tag = get_current_month_tag()
     raw = fetch_url(url, timeout=12)
     results = []
     if not raw or not HAS_LXML:
@@ -286,7 +291,7 @@ def fetch_bugcrowd_intel(max_items: int = 6) -> List[Dict[str, Any]]:
                 'summary': f"Bugcrowd technical article & intelligence: {title}",
                 'is_new': True,
                 'is_popular': False,
-                'badge': '🔥 MỚI NHẤT (T11/2026)'
+                'badge': f'🔥 MỚI NHẤT ({month_tag})'
             })
             if len(results) >= max_items:
                 break
@@ -305,6 +310,7 @@ def fetch_yeswehack_intel(max_items: int = 6) -> List[Dict[str, Any]]:
     seen = set()
     if not HAS_LXML:
         return results
+    month_tag = get_current_month_tag()
     for u in urls:
         raw = fetch_url(u, timeout=10)
         if not raw:
@@ -328,7 +334,7 @@ def fetch_yeswehack_intel(max_items: int = 6) -> List[Dict[str, Any]]:
                         'summary': f"YesWeHack security disclosure & writeup: {text}",
                         'is_new': True,
                         'is_popular': False,
-                        'badge': '🔥 MỚI NHẤT (T11/2026)'
+                        'badge': f'🔥 MỚI NHẤT ({month_tag})'
                     })
                     if len(results) >= max_items:
                         break

@@ -372,9 +372,9 @@
             </span>
             <h3 class="text-sm font-extrabold text-white flex items-center gap-2">
               <i class="fa-solid fa-fire text-amber-400 text-base"></i>
-              10 BÁO CÁO MỚI NHẤT VỪA CÔNG BỐ (NEW ARRIVALS - THÁNG 11/2026)
+              <span id="newest-disclosures-heading">10 BÁO CÁO MỚI NHẤT VỪA CÔNG BỐ (NEW ARRIVALS - THÁNG 12/2026)</span>
             </h3>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-red-500/20 text-red-300 border border-red-500/40">THÁNG 11/2026</span>
+            <span id="newest-disclosures-month-pill" class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-red-500/20 text-red-300 border border-red-500/40">THÁNG 12/2026</span>
           </div>
           <span class="text-xs text-amber-300/80 hidden sm:inline"><i class="fa-solid fa-clock-rotate-left mr-1"></i>Tự động cập nhật theo đợt nạp mới</span>
         </div>
@@ -522,7 +522,7 @@
   <!-- FOOTER -->
   <footer class="border-t border-cyber-cardBorder bg-cyber-dark/80 px-4 py-4 text-center text-xs text-slate-500 mt-auto">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-      <p>🛡️ <strong>Cyber Intelligence &amp; Bug Bounty Hub</strong> • Tự động hóa tình báo an toàn thông tin hàng ngày (Tháng 11/2026)</p>
+      <p>🛡️ <strong>Cyber Intelligence &amp; Bug Bounty Hub</strong> • Tự động hóa tình báo an toàn thông tin hàng ngày (<span id="footer-month-label">Tháng 12/2026</span>)</p>
       <div class="flex items-center gap-4 text-slate-400">
         <a href="https://github.com/Hoang456-crush/cyber-intel-update" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 flex items-center gap-1">
           <i class="fa-brands fa-github"></i> Repository
@@ -549,12 +549,13 @@
     let activeFilter = 'all';
     let deferredPrompt = null;
 
+    const CHECKLIST_STORAGE_KEY = 'bug_bounty_checklist_2026_12';
     const DEFAULT_CHECKLIST = [
-      { id: 'task-1', title: 'Quét Craft CMS với CVE-2026-123488 trên các chương trình Bug Bounty có scope Wildcard', done: false },
-      { id: 'task-2', title: 'Rà soát API Laravel với CVE-2026-114509 (gửi Bearer Token rỗng hoặc mảng type-juggling)', done: false },
-      { id: 'task-3', title: 'Thử nghiệm Pixel Flood Attack kích thước 50,000x50,000 pixel trên các chức năng upload avatar/logo', done: false },
-      { id: 'task-4', title: 'Dùng Shodan dork tìm các máy chủ Langflow (CVE-2026-105740) & MLflow (CVE-2026-116690) mở public', done: false },
-      { id: 'task-5', title: 'Kiểm tra endpoint upload ảnh/PDF xem có sử dụng Ghostscript Sandbox thoát lệnh không', done: false }
+      { id: 'task-1', title: 'Kiểm tra LiteLLM proxy (/prompts/test) trên các target AI với CVE-2026-37004 (SSTI to RCE)', done: false },
+      { id: 'task-2', title: 'Rà soát site WordPress dùng WP Rocket 3.15 - 3.24.1 với endpoint admin-ajax.php?action=rocket_beacon (CVE-2026-125812)', done: false },
+      { id: 'task-3', title: 'Quét Rejetto HFS 3.0.0 - 3.2.0 (CVE-2026-61500 - CISA KEV) và thử kiểm tra session cookie PRNG', done: false },
+      { id: 'task-4', title: 'Tìm kiếm Citrix NetScaler Gateway qua Shodan và kiểm tra build <= 14.1-73.32 / 13.1-63.21 (CVE-2026-19490)', done: false },
+      { id: 'task-5', title: 'Kiểm tra các ứng dụng Next.js mới đưa vào CISA KEV ngày 16/12/2026 (CVE-2025-29927 x-middleware-subrequest bypass)', done: false }
     ];
 
     const IS_STATIC = window.location.protocol === 'file:' || 
@@ -668,9 +669,19 @@
       const intel = globalData.intel || {};
       const status = globalData.system_status || {};
 
-      // Sync info
+      // Sync info & Dynamic Month/Year
       const lastSync = status.last_sync || intel.collected_at || "Vừa cập nhật";
       document.getElementById('last-sync-time').innerText = `Cập nhật lúc: ${lastSync.replace('T', ' ').slice(0, 19)}`;
+
+      const refDate = intel.collected_at ? new Date(intel.collected_at) : new Date();
+      const monthNum = isNaN(refDate.getTime()) ? (new Date().getMonth() + 1) : (refDate.getMonth() + 1);
+      const yearNum = isNaN(refDate.getTime()) ? new Date().getFullYear() : refDate.getFullYear();
+      const headingEl = document.getElementById('newest-disclosures-heading');
+      if (headingEl) headingEl.innerText = `10 BÁO CÁO MỚI NHẤT VỪA CÔNG BỐ (NEW ARRIVALS - THÁNG ${monthNum}/${yearNum})`;
+      const pillEl = document.getElementById('newest-disclosures-month-pill');
+      if (pillEl) pillEl.innerText = `THÁNG ${monthNum}/${yearNum}`;
+      const footerEl = document.getElementById('footer-month-label');
+      if (footerEl) footerEl.innerText = `Tháng ${monthNum}/${yearNum}`;
 
       // Metric Counts
       document.getElementById('stat-cve-count').innerText = (intel.top_actionable_cves || []).length || 12;
@@ -853,7 +864,7 @@
             <div class="flex items-center justify-between gap-2 mb-2.5">
               <div class="flex items-center gap-1.5">
                 <span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold font-mono bg-gradient-to-r from-red-500 to-amber-500 text-white shadow-md shadow-red-500/30 flex items-center gap-1.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>${item.badge || '🔥 MỚI NHẤT (T11/2026)'}
+                  <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>${item.badge || '🔥 MỚI NHẤT (T12/2026)'}
                 </span>
                 <span class="px-2 py-0.5 rounded text-[11px] font-bold border ${badgeColor}">
                   ${item.platform}
@@ -1154,7 +1165,7 @@
     // --- TAB 6: RENDER CHECKLIST ---
     function renderChecklist() {
       const container = document.getElementById('checklist-container');
-      const saved = JSON.parse(localStorage.getItem('bug_bounty_checklist') || 'null') || DEFAULT_CHECKLIST;
+      const saved = JSON.parse(localStorage.getItem(CHECKLIST_STORAGE_KEY) || 'null') || DEFAULT_CHECKLIST;
 
       container.innerHTML = `
         <div class="flex items-center justify-between pb-2 border-b border-slate-800 text-xs text-slate-400">
@@ -1178,14 +1189,14 @@
     }
 
     function toggleChecklistItem(id) {
-      let saved = JSON.parse(localStorage.getItem('bug_bounty_checklist') || 'null') || DEFAULT_CHECKLIST;
+      let saved = JSON.parse(localStorage.getItem(CHECKLIST_STORAGE_KEY) || 'null') || DEFAULT_CHECKLIST;
       saved = saved.map(i => i.id === id ? { ...i, done: !i.done } : i);
-      localStorage.setItem('bug_bounty_checklist', JSON.stringify(saved));
+      localStorage.setItem(CHECKLIST_STORAGE_KEY, JSON.stringify(saved));
       renderChecklist();
     }
 
     function resetChecklist() {
-      localStorage.setItem('bug_bounty_checklist', JSON.stringify(DEFAULT_CHECKLIST));
+      localStorage.setItem(CHECKLIST_STORAGE_KEY, JSON.stringify(DEFAULT_CHECKLIST));
       renderChecklist();
     }
 

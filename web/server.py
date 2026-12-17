@@ -279,13 +279,22 @@ async def handle_get_data(request):
                 data = json.load(f)
         except Exception as e:
             data = {"error": f"Failed reading cache: {e}"}
+
+    cve_guides = ACTIONABLE_CVE_GUIDES
+    guides_file = CACHE_DIR / "cve_guides.json"
+    if guides_file.exists():
+        try:
+            with open(guides_file, "r", encoding="utf-8") as f:
+                cve_guides = json.load(f)
+        except Exception:
+            pass
     
     app_state["schedule_info"]["next_runs"] = calculate_next_runs()
     
     payload = {
         "status": "success",
         "system_status": app_state,
-        "cve_guides": ACTIONABLE_CVE_GUIDES,
+        "cve_guides": cve_guides,
         "intel": data
     }
     return web.json_response(payload)
