@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-16T21:29:16.869368+00:00",
+  "collected_at": "2026-12-17T06:49:39.199667+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
-    "nuclei_cves_count": 0,
+    "nuclei_cves_count": 20,
     "hackerone_disclosures_count": 60,
     "hackerone_newest_count": 10,
     "hackerone_popular_count": 50,
@@ -10,85 +10,121 @@
     "yeswehack_articles_count": 2,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
-    "total_actionable_cves": 8
+    "total_actionable_cves": 28
   },
   "top_actionable_cves": [
     {
-      "cve_id": "CVE-2020-29583",
-      "title": "Zyxel Multiple Products - Zyxel Multiple Products Use of Hard-Coded Credentials Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-125812",
+      "title": "WP Media WP Rocket - Path Traversal (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2019-8394",
-      "title": "Zoho ManageEngine - Zoho ManageEngine ServiceDesk Plus (SDP) File Upload Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-123903",
+      "title": "VMware vCenter - Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2020-10189",
-      "title": "Zoho ManageEngine - Zoho ManageEngine Desktop Central File Upload Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-107328",
+      "title": "IBM Langflow OSS - Remote Code Execution (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2021-40539",
-      "title": "Zoho ManageEngine - Zoho ManageEngine ADSelfService Plus Authentication Bypass Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-104286",
+      "title": "Fortinet FortiMail - Path Traversal (passive) (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2021-27561",
-      "title": "Yealink Device Management - Yealink Device Management Server-Side Request Forgery (SSRF) Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-90436",
+      "title": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation (@popy21)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2019-9978",
-      "title": "WordPress Social Warfare Plugin - WordPress Social Warfare Plugin Cross-Site Scripting (XSS) Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-73665",
+      "title": "FreePBX - Command Injection (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2020-11738",
-      "title": "WordPress Snap Creek Duplicator Plugin - WordPress Snap Creek Duplicator Plugin File Download Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-61500",
+      "title": "Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key (@ritikchaddha)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2020-25213",
-      "title": "WordPress File Manager Plugin - WordPress File Manager Plugin Remote Code Execution Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-41473",
+      "title": "CyberPanel - Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-37004",
+      "title": "LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE (@Ayham970)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-34909",
+      "title": "UniFi OS - Path Traversal (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-33309",
+      "title": "Langflow - Arbitrary File Write & Remote Code Execution (@s4e-io)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-19490",
+      "title": "Citrix NetScaler ADC & Gateway - SAML nFactor Context Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     }
   ],
   "nuclei_release": {
-    "tag": "",
-    "name": null
+    "tag": "v10.5.4",
+    "name": "Nuclei Templates v10.5.4 - Release Notes"
   },
   "cisa_kev_recent": [
     {
@@ -3656,6 +3692,13 @@
   },
   "hacking_news": [
     {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "pub_date": "Thu, 17 Dec 2026 10:46:22 +0530",
+      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+      "source": "The Hacker News"
+    },
+    {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
       "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "pub_date": "Thu, 17 Dec 2026 00:56:51 +0530",
@@ -3677,11 +3720,18 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "pub_date": "Wed, 16 Dec 2026 22:26:17 +0530",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
-      "source": "The Hacker News"
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "pub_date": "Thu, 17 Dec 2026 06:00:00 GMT",
+      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+      "source": "DarkReading"
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "pub_date": "Wed, 16 Dec 2026 22:23:17 GMT",
+      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+      "source": "DarkReading"
     },
     {
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -3689,23 +3739,30 @@
       "pub_date": "Wed, 16 Dec 2026 20:38:20 GMT",
       "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
       "source": "DarkReading"
-    },
-    {
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-      "pub_date": "Wed, 16 Dec 2026 15:48:55 GMT",
-      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-      "source": "DarkReading"
-    },
-    {
-      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-      "pub_date": "Wed, 16 Dec 2026 14:46:24 GMT",
-      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-      "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "pub_date": "2026-12-16T23:54:15+00:00",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "datasette-enrichments 0.7a0",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "pub_date": "2026-12-16T22:37:40+00:00",
+      "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update an",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "pub_date": "2026-12-16T22:17:40+00:00",
+      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
       "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
@@ -3725,27 +3782,6 @@
       "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
       "pub_date": "2026-12-15T22:50:58+00:00",
       "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Ask HN: How do I stop getting dumber",
-      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "pub_date": "2026-12-15T15:58:40+00:00",
-      "summary": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal ",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Quoting Sarah Drasner",
-      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "pub_date": "2026-12-14T23:01:10+00:00",
-      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed.",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "pub_date": "2026-12-13T23:45:15+00:00",
-      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be",
       "source": "Simon Willison AI Research"
     }
   ]
