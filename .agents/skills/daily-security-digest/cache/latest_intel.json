@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T17:57:29.400756+00:00",
+  "collected_at": "2026-12-19T05:52:57.847671+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -128,83 +128,83 @@
   },
   "cisa_kev_recent": [
     {
-      "cve_id": "CVE-2026-151754",
-      "vendor_project": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "vulnerability_name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "date_added": "2026-12-17",
-      "short_description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "cve_id": "CVE-2026-152070",
+      "vendor_project": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerability_name": "Acronis Backup Improper Authorization Vulnerability",
+      "date_added": "2026-12-18",
+      "short_description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     },
     {
-      "cve_id": "CVE-2026-154269",
-      "vendor_project": "Drupal",
-      "product": "Core",
-      "vulnerability_name": "Drupal Core Missing Authorization Vulnerability",
-      "date_added": "2026-12-17",
-      "short_description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "cve_id": "CVE-2026-152079",
+      "vendor_project": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerability_name": "Acronis Backup OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "short_description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     },
     {
-      "cve_id": "CVE-2026-133146",
-      "vendor_project": "Ping Identity",
-      "product": "PingAM",
-      "vulnerability_name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "date_added": "2026-12-17",
-      "short_description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "cve_id": "CVE-2026-146888",
+      "vendor_project": "Mitel",
+      "product": "MiCollab",
+      "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "short_description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     },
     {
-      "cve_id": "CVE-2022-32793",
-      "vendor_project": "Apple",
-      "product": "Multiple Products",
-      "vulnerability_name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "date_added": "2026-12-16",
-      "short_description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "cve_id": "CVE-2026-146879",
+      "vendor_project": "Mitel",
+      "product": "MiCollab",
+      "vulnerability_name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "date_added": "2026-12-18",
+      "short_description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     },
     {
-      "cve_id": "CVE-2022-26771",
-      "vendor_project": "Apple",
-      "product": "Multiple Products",
-      "vulnerability_name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "date_added": "2026-12-16",
-      "short_description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+      "cve_id": "CVE-2026-146868",
+      "vendor_project": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "vulnerability_name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "date_added": "2026-12-18",
+      "short_description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     },
     {
-      "cve_id": "CVE-2024-3157",
-      "vendor_project": "Google",
-      "product": "Chromium",
-      "vulnerability_name": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "date_added": "2026-12-16",
-      "short_description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+      "cve_id": "CVE-2026-146859",
+      "vendor_project": "Mitel",
+      "product": "MiCollab",
+      "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "short_description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     },
     {
-      "cve_id": "CVE-2026-120017",
-      "vendor_project": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "vulnerability_name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "date_added": "2026-12-16",
-      "short_description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+      "cve_id": "CVE-2026-146857",
+      "vendor_project": "Mitel",
+      "product": "MiCollab",
+      "vulnerability_name": "Mitel MiCollab SQL Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "short_description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     },
     {
-      "cve_id": "CVE-2025-29927",
-      "vendor_project": "Vercel",
-      "product": "Next.js",
-      "vulnerability_name": "Vercel Next.js Improper Authorization Vulnerability",
-      "date_added": "2026-12-16",
-      "short_description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-      "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+      "cve_id": "CVE-2026-155117",
+      "vendor_project": "Mitel",
+      "product": "MiCollab",
+      "vulnerability_name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "date_added": "2026-12-18",
+      "short_description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     }
   ],
@@ -3720,24 +3720,24 @@
       "source": "The Hacker News"
     },
     {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "pub_date": "Fri, 18 Dec 2026 21:36:22 GMT",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "source": "DarkReading"
+    },
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "pub_date": "Fri, 18 Dec 2026 18:38:26 GMT",
+      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+      "source": "DarkReading"
+    },
+    {
       "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
       "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
       "pub_date": "Fri, 18 Dec 2026 15:00:00 GMT",
       "summary": "If your team can't report time to ownership, you need to build that metric.",
-      "source": "DarkReading"
-    },
-    {
-      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-      "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-      "pub_date": "Fri, 18 Dec 2026 14:00:00 GMT",
-      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-      "source": "DarkReading"
-    },
-    {
-      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
-      "pub_date": "Thu, 17 Dec 2026 22:55:02 GMT",
-      "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
       "source": "DarkReading"
     }
   ],
