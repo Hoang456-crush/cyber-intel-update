@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-19T17:26:13.907213+00:00",
+  "collected_at": "2026-12-20T05:50:17.979404+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
-    "nuclei_cves_count": 0,
+    "nuclei_cves_count": 20,
     "hackerone_disclosures_count": 60,
     "hackerone_newest_count": 10,
     "hackerone_popular_count": 50,
@@ -10,85 +10,121 @@
     "yeswehack_articles_count": 2,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
-    "total_actionable_cves": 8
+    "total_actionable_cves": 28
   },
   "top_actionable_cves": [
     {
-      "cve_id": "CVE-2026-152070",
-      "title": "Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-125812",
+      "title": "WP Media WP Rocket - Path Traversal (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-152079",
-      "title": "Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-123903",
+      "title": "VMware vCenter - Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146888",
-      "title": "Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-107328",
+      "title": "IBM Langflow OSS - Remote Code Execution (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146879",
-      "title": "Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-104286",
+      "title": "Fortinet FortiMail - Path Traversal (passive) (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146868",
-      "title": "Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-90436",
+      "title": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation (@popy21)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146859",
-      "title": "Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-73665",
+      "title": "FreePBX - Command Injection (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146857",
-      "title": "Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-61500",
+      "title": "Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key (@ritikchaddha)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-155117",
-      "title": "Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-41473",
+      "title": "CyberPanel - Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-37004",
+      "title": "LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE (@Ayham970)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-34909",
+      "title": "UniFi OS - Path Traversal (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-33309",
+      "title": "Langflow - Arbitrary File Write & Remote Code Execution (@s4e-io)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-19490",
+      "title": "Citrix NetScaler ADC & Gateway - SAML nFactor Context Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     }
   ],
   "nuclei_release": {
-    "tag": "",
-    "name": null
+    "tag": "v10.5.4",
+    "name": "Nuclei Templates v10.5.4 - Release Notes"
   },
   "cisa_kev_recent": [
     {
@@ -3707,6 +3743,20 @@
   ],
   "ai_security_news": [
     {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "pub_date": "2026-12-19T23:56:01+00:00",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube ",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "pub_date": "2026-12-19T21:53:24+00:00",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh",
+      "source": "Simon Willison AI Research"
+    },
+    {
       "title": "llm-openai-via-codex 0.1a1",
       "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
       "pub_date": "2026-12-18T07:10:13+00:00",
@@ -3732,20 +3782,6 @@
       "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
       "pub_date": "2026-12-17T01:02:01+00:00",
       "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Dat",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "pub_date": "2026-12-16T23:54:15+00:00",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "datasette-enrichments 0.7a0",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "pub_date": "2026-12-16T22:37:40+00:00",
-      "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update an",
       "source": "Simon Willison AI Research"
     }
   ]
