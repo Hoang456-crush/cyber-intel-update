@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T21:24:31.364994+00:00",
+  "collected_at": "2026-12-22T07:14:41.735916+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -3692,6 +3692,27 @@
   },
   "hacking_news": [
     {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "pub_date": "Tue, 22 Dec 2026 08:09:40 +0530",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "pub_date": "Tue, 22 Dec 2026 07:58:11 +0530",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "pub_date": "Tue, 22 Dec 2026 07:56:28 +0530",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
       "pub_date": "Tue, 22 Dec 2026 00:23:31 +0530",
@@ -3699,25 +3720,11 @@
       "source": "The Hacker News"
     },
     {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "pub_date": "Tue, 22 Dec 2026 00:03:29 +0530",
-      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "pub_date": "Mon, 21 Dec 2026 23:39:44 +0530",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "pub_date": "Mon, 21 Dec 2026 23:26:57 +0530",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
-      "source": "The Hacker News"
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "pub_date": "Mon, 21 Dec 2026 21:48:37 GMT",
+      "summary": "A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+      "source": "DarkReading"
     },
     {
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
@@ -3732,16 +3739,23 @@
       "pub_date": "Mon, 21 Dec 2026 15:27:39 GMT",
       "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
       "source": "DarkReading"
-    },
-    {
-      "title": "America's Cybersecurity Wake-Up Call",
-      "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "pub_date": "Mon, 21 Dec 2026 14:00:24 GMT",
-      "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
-      "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Quoting Artificial Analysis",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "pub_date": "2026-12-21T23:59:32+00:00",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "pub_date": "2026-12-21T23:47:39+00:00",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent anno",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -3768,20 +3782,6 @@
       "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
       "pub_date": "2026-12-18T00:27:27+00:00",
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow p",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "UK mountains in the Grand Canyon",
-      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "pub_date": "2026-12-17T22:32:19+00:00",
-      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it ",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "datasette-enrichments-re2 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "pub_date": "2026-12-17T01:02:01+00:00",
-      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Dat",
       "source": "Simon Willison AI Research"
     }
   ]
