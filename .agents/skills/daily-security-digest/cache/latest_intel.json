@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-23T06:50:06.407497+00:00",
+  "collected_at": "2026-12-23T19:26:04.821006+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
-    "nuclei_cves_count": 0,
+    "nuclei_cves_count": 20,
     "hackerone_disclosures_count": 60,
     "hackerone_newest_count": 10,
     "hackerone_popular_count": 50,
@@ -10,87 +10,163 @@
     "yeswehack_articles_count": 2,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
-    "total_actionable_cves": 8
+    "total_actionable_cves": 28
   },
   "top_actionable_cves": [
     {
-      "cve_id": "CVE-2026-138442",
-      "title": "ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-125812",
+      "title": "WP Media WP Rocket - Path Traversal (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-145459",
-      "title": "Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-123903",
+      "title": "VMware vCenter - Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-152070",
-      "title": "Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-107328",
+      "title": "IBM Langflow OSS - Remote Code Execution (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-152079",
-      "title": "Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-104286",
+      "title": "Fortinet FortiMail - Path Traversal (passive) (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146888",
-      "title": "Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-90436",
+      "title": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation (@popy21)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146879",
-      "title": "Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-73665",
+      "title": "FreePBX - Command Injection (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146868",
-      "title": "Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-61500",
+      "title": "Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key (@ritikchaddha)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-146859",
-      "title": "Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
-      "severity": "HIGH/CRITICAL",
-      "has_nuclei_template": false,
-      "is_in_kev": true,
-      "source": "CISA KEV Catalog",
-      "actionability_score": 8
+      "cve_id": "CVE-2026-41473",
+      "title": "CyberPanel - Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-37004",
+      "title": "LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE (@Ayham970)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-34909",
+      "title": "UniFi OS - Path Traversal (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-33309",
+      "title": "Langflow - Arbitrary File Write & Remote Code Execution (@s4e-io)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
+    },
+    {
+      "cve_id": "CVE-2026-19490",
+      "title": "Citrix NetScaler ADC & Gateway - SAML nFactor Context Authentication Bypass (@0x_Akoko)",
+      "severity": "CRITICAL",
+      "has_nuclei_template": true,
+      "is_in_kev": false,
+      "source": "Nuclei-Templates Release",
+      "actionability_score": 9
     }
   ],
   "nuclei_release": {
-    "tag": "",
-    "name": null
+    "tag": "v10.5.4",
+    "name": "Nuclei Templates v10.5.4 - Release Notes"
   },
   "cisa_kev_recent": [
+    {
+      "cve_id": "CVE-2026-156442",
+      "vendor_project": "Quantum",
+      "product": "CatDV",
+      "vulnerability_name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "date_added": "2026-12-23",
+      "short_description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware_use": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-156441",
+      "vendor_project": "Quantum",
+      "product": "CatDV",
+      "vulnerability_name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "date_added": "2026-12-23",
+      "short_description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware_use": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-125615",
+      "vendor_project": "Six Apart",
+      "product": "Movable Type",
+      "vulnerability_name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "date_added": "2026-12-23",
+      "short_description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware_use": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-144980",
+      "vendor_project": "Six Apart",
+      "product": "Movable Type",
+      "vulnerability_name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "date_added": "2026-12-23",
+      "short_description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware_use": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-138442",
       "vendor_project": "ServiceNow",
@@ -128,46 +204,6 @@
       "vulnerability_name": "Acronis Backup OS Command Injection Vulnerability",
       "date_added": "2026-12-18",
       "short_description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware_use": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-146888",
-      "vendor_project": "Mitel",
-      "product": "MiCollab",
-      "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "short_description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware_use": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-146879",
-      "vendor_project": "Mitel",
-      "product": "MiCollab",
-      "vulnerability_name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "date_added": "2026-12-18",
-      "short_description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware_use": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-146868",
-      "vendor_project": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "vulnerability_name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "date_added": "2026-12-18",
-      "short_description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware_use": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-146859",
-      "vendor_project": "Mitel",
-      "product": "MiCollab",
-      "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "short_description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware_use": "Unknown"
     }
@@ -3656,32 +3692,46 @@
   },
   "hacking_news": [
     {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "pub_date": "Tue, 22 Dec 2026 23:12:41 +0530",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "pub_date": "Wed, 23 Dec 2026 22:20:51 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
       "source": "The Hacker News"
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "pub_date": "Tue, 22 Dec 2026 23:01:20 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "pub_date": "Wed, 23 Dec 2026 21:39:00 +0530",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "pub_date": "Tue, 22 Dec 2026 20:23:38 +0530",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "pub_date": "Wed, 23 Dec 2026 21:13:25 +0530",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
       "source": "The Hacker News"
     },
     {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "pub_date": "Tue, 22 Dec 2026 17:31:04 +0530",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "pub_date": "Wed, 23 Dec 2026 20:59:06 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
       "source": "The Hacker News"
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "pub_date": "Wed, 23 Dec 2026 17:05:31 GMT",
+      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+      "source": "DarkReading"
+    },
+    {
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "pub_date": "",
+      "summary": "",
+      "source": "DarkReading"
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
@@ -3689,23 +3739,16 @@
       "pub_date": "Tue, 22 Dec 2026 22:27:55 GMT",
       "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
       "source": "DarkReading"
-    },
-    {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "pub_date": "Tue, 22 Dec 2026 19:22:06 GMT",
-      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-      "source": "DarkReading"
-    },
-    {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "pub_date": "Mon, 21 Dec 2026 23:18:38 GMT",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-      "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "Quoting Boris Cherny",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "pub_date": "2026-12-23T10:29:47+00:00",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months ",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "datasette-export-database 0.3a3",
       "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -3739,13 +3782,6 @@
       "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
       "pub_date": "2026-12-19T23:56:01+00:00",
       "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube ",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Quoting Maciej Cegłowski",
-      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "pub_date": "2026-12-19T21:53:24+00:00",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh",
       "source": "Simon Willison AI Research"
     }
   ]
