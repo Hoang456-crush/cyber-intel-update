@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-22T19:46:48.879277+00:00",
+  "collected_at": "2026-12-23T06:50:06.407497+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
-    "nuclei_cves_count": 20,
+    "nuclei_cves_count": 0,
     "hackerone_disclosures_count": 60,
     "hackerone_newest_count": 10,
     "hackerone_popular_count": 50,
@@ -10,121 +10,85 @@
     "yeswehack_articles_count": 2,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
-    "total_actionable_cves": 28
+    "total_actionable_cves": 8
   },
   "top_actionable_cves": [
     {
-      "cve_id": "CVE-2026-125812",
-      "title": "WP Media WP Rocket - Path Traversal (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-138442",
+      "title": "ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-123903",
-      "title": "VMware vCenter - Authentication Bypass (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-145459",
+      "title": "Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-107328",
-      "title": "IBM Langflow OSS - Remote Code Execution (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-152070",
+      "title": "Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-104286",
-      "title": "Fortinet FortiMail - Path Traversal (passive) (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-152079",
+      "title": "Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-90436",
-      "title": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation (@popy21)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-146888",
+      "title": "Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-73665",
-      "title": "FreePBX - Command Injection (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-146879",
+      "title": "Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-61500",
-      "title": "Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key (@ritikchaddha)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-146868",
+      "title": "Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-41473",
-      "title": "CyberPanel - Authentication Bypass (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
-    },
-    {
-      "cve_id": "CVE-2026-37004",
-      "title": "LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE (@Ayham970)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
-    },
-    {
-      "cve_id": "CVE-2026-34909",
-      "title": "UniFi OS - Path Traversal (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
-    },
-    {
-      "cve_id": "CVE-2026-33309",
-      "title": "Langflow - Arbitrary File Write & Remote Code Execution (@s4e-io)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
-    },
-    {
-      "cve_id": "CVE-2026-19490",
-      "title": "Citrix NetScaler ADC & Gateway - SAML nFactor Context Authentication Bypass (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-146859",
+      "title": "Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     }
   ],
   "nuclei_release": {
-    "tag": "v10.5.4",
-    "name": "Nuclei Templates v10.5.4 - Release Notes"
+    "tag": "",
+    "name": null
   },
   "cisa_kev_recent": [
     {
@@ -3709,7 +3673,7 @@
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "pub_date": "Tue, 22 Dec 2026 20:23:38 +0530",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
       "source": "The Hacker News"
     },
     {
@@ -3720,28 +3684,42 @@
       "source": "The Hacker News"
     },
     {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "pub_date": "Tue, 22 Dec 2026 22:27:55 GMT",
+      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "source": "DarkReading"
+    },
+    {
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "pub_date": "Tue, 22 Dec 2026 19:22:06 GMT",
+      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "source": "DarkReading"
+    },
+    {
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "pub_date": "Mon, 21 Dec 2026 23:18:38 GMT",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
-      "source": "DarkReading"
-    },
-    {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "pub_date": "Mon, 21 Dec 2026 21:48:37 GMT",
-      "summary": "A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-      "source": "DarkReading"
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "pub_date": "Mon, 21 Dec 2026 19:31:58 GMT",
-      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
       "source": "DarkReading"
     }
   ],
   "ai_security_news": [
+    {
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "pub_date": "2026-12-22T23:57:20+00:00",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "source": "Simon Willison AI Research"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "pub_date": "2026-12-22T23:53:09+00:00",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "Quoting Artificial Analysis",
       "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -3768,20 +3746,6 @@
       "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "pub_date": "2026-12-19T21:53:24+00:00",
       "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "llm-openai-via-codex 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "pub_date": "2026-12-18T07:10:13+00:00",
-      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Quoting Gilad Edelman",
-      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "pub_date": "2026-12-18T00:27:27+00:00",
-      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow p",
       "source": "Simon Willison AI Research"
     }
   ]
