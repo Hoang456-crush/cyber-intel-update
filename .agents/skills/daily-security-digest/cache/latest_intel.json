@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T17:54:18.546277+00:00",
+  "collected_at": "2026-12-27T06:47:33.319136+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
     "nuclei_cves_count": 20,
@@ -10,12 +10,12 @@
     "yeswehack_articles_count": 2,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
-    "total_actionable_cves": 28
+    "total_actionable_cves": 27
   },
   "top_actionable_cves": [
     {
-      "cve_id": "CVE-2026-125812",
-      "title": "WP Media WP Rocket - Path Traversal (@0x_Akoko)",
+      "cve_id": "CVE-2026-156569",
+      "title": "Webmin - Authentication Bypass (@Securin)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -23,8 +23,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-123903",
-      "title": "VMware vCenter - Authentication Bypass (@0x_Akoko)",
+      "cve_id": "CVE-2026-154269",
+      "title": "Drupal Core JSON:API - Restricted Resource Information Disclosure (@0xABCD01, @dinosn)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -32,8 +32,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-107328",
-      "title": "IBM Langflow OSS - Remote Code Execution (@0x_Akoko)",
+      "cve_id": "CVE-2026-142748",
+      "title": "Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework (NemesIIS) (@slcyber, @assetnote, @DhiyaneshDk, @s4e-io, @Nick Vidovic)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -41,8 +41,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-104286",
-      "title": "Fortinet FortiMail - Path Traversal (passive) (@0x_Akoko)",
+      "cve_id": "CVE-2026-142383",
+      "title": "Fortinet FortiWeb - Unauthenticated Administrator API Access (@theamanrawat)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -50,8 +50,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-90436",
-      "title": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation (@popy21)",
+      "cve_id": "CVE-2026-142119",
+      "title": "ONLYOFFICE Workspace - Command Injection (@himfatihoner)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -59,8 +59,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-73665",
-      "title": "FreePBX - Command Injection (@0x_Akoko)",
+      "cve_id": "CVE-2026-141275",
+      "title": "Ivanti Virtual Traffic Manager - Authentication Bypass (@0x_Akoko)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -68,8 +68,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-61500",
-      "title": "Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key (@ritikchaddha)",
+      "cve_id": "CVE-2026-140097",
+      "title": "Vite Dev Server - Virtual Module Injection (@nnik-cmd)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -77,8 +77,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-41473",
-      "title": "CyberPanel - Authentication Bypass (@0x_Akoko)",
+      "cve_id": "CVE-2026-136858",
+      "title": "JetBrains TeamCity - Authentication Bypass (passive) (@popy21)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -86,8 +86,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-37004",
-      "title": "LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE (@Ayham970)",
+      "cve_id": "CVE-2026-136716",
+      "title": "Drupal Core < 10.6.23, 11.3.23, 11.4.14 - Exposed Installer Access Bypass (@fouadbehtaher)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -95,8 +95,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-34909",
-      "title": "UniFi OS - Path Traversal (@0x_Akoko)",
+      "cve_id": "CVE-2026-132165",
+      "title": "Drupal Core - Installer Missing Authentication (@0x_Akoko)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -104,8 +104,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-33309",
-      "title": "Langflow - Arbitrary File Write & Remote Code Execution (@s4e-io)",
+      "cve_id": "CVE-2026-127507",
+      "title": "Oracle Database XML DB - Pre-Auth Memory Corruption (@DhiyaneshDk, @s4e-io)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -113,18 +113,18 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-19490",
-      "title": "Citrix NetScaler ADC & Gateway - SAML nFactor Context Authentication Bypass (@0x_Akoko)",
+      "cve_id": "CVE-2026-125615",
+      "title": "Movable Type - Command Injection (@Augmaster)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
-      "is_in_kev": false,
+      "is_in_kev": true,
       "source": "Nuclei-Templates Release",
       "actionability_score": 9
     }
   ],
   "nuclei_release": {
-    "tag": "v10.5.4",
-    "name": "Nuclei Templates v10.5.4 - Release Notes"
+    "tag": "v10.5.5",
+    "name": "Nuclei Templates v10.5.5 – Year-End Release Notes"
   },
   "cisa_kev_recent": [
     {
