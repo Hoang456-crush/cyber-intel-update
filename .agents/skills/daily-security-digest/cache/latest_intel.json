@@ -1,8 +1,8 @@
 {
-  "collected_at": "2027-01-01T07:49:30.262526+00:00",
+  "collected_at": "2027-01-01T20:38:57.568412+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
-    "nuclei_cves_count": 20,
+    "nuclei_cves_count": 5,
     "hackerone_disclosures_count": 60,
     "hackerone_newest_count": 10,
     "hackerone_popular_count": 50,
@@ -10,12 +10,12 @@
     "yeswehack_articles_count": 2,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
-    "total_actionable_cves": 28
+    "total_actionable_cves": 12
   },
   "top_actionable_cves": [
     {
-      "cve_id": "CVE-2026-156569",
-      "title": "Webmin - Authentication Bypass (@Securin)",
+      "cve_id": "CVE-2026-156125",
+      "title": "Grokability Snipe-IT - Authentication Bypass (@KHikmet)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -23,8 +23,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-154269",
-      "title": "Drupal Core JSON:API - Restricted Resource Information Disclosure (@0xABCD01, @dinosn)",
+      "cve_id": "CVE-2026-108107",
+      "title": "PHPNuxBill - SQL Injection (@maulanawirawan)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -32,8 +32,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-142748",
-      "title": "Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework (NemesIIS) (@slcyber, @assetnote, @DhiyaneshDk, @s4e-io, @Nick Vidovic)",
+      "cve_id": "CVE-2026-102738",
+      "title": "NPMplus - Path Traversal (@tommyquak)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -41,8 +41,8 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-142383",
-      "title": "Fortinet FortiWeb - Unauthenticated Administrator API Access (@theamanrawat)",
+      "cve_id": "CVE-2026-11964",
+      "title": "User Registration & Membership WordPress plugin - Authentication Bypass (@aleff-github)",
       "severity": "CRITICAL",
       "has_nuclei_template": true,
       "is_in_kev": false,
@@ -50,81 +50,81 @@
       "actionability_score": 9
     },
     {
-      "cve_id": "CVE-2026-142119",
-      "title": "ONLYOFFICE Workspace - Command Injection (@himfatihoner)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-160777",
+      "title": "Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-141275",
-      "title": "Ivanti Virtual Traffic Manager - Authentication Bypass (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-107105",
+      "title": "Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-140097",
-      "title": "Vite Dev Server - Virtual Module Injection (@nnik-cmd)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-149566",
+      "title": "Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-136858",
-      "title": "JetBrains TeamCity - Authentication Bypass (passive) (@popy21)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-13403",
+      "title": "Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-136716",
-      "title": "Drupal Core < 10.6.23, 11.3.23, 11.4.14 - Exposed Installer Access Bypass (@fouadbehtaher)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-107101",
+      "title": "Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-132165",
-      "title": "Drupal Core - Installer Missing Authentication (@0x_Akoko)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-94182",
+      "title": "PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-127507",
-      "title": "Oracle Database XML DB - Pre-Auth Memory Corruption (@DhiyaneshDk, @s4e-io)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-160616",
+      "title": "PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     },
     {
-      "cve_id": "CVE-2026-125615",
-      "title": "Movable Type - Command Injection (@Augmaster)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
+      "cve_id": "CVE-2026-160618",
+      "title": "PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability",
+      "severity": "HIGH/CRITICAL",
+      "has_nuclei_template": false,
+      "is_in_kev": true,
+      "source": "CISA KEV Catalog",
+      "actionability_score": 8
     }
   ],
   "nuclei_release": {
-    "tag": "v10.5.5",
-    "name": "Nuclei Templates v10.5.5 – Year-End Release Notes"
+    "tag": "v10.5.7",
+    "name": "Nuclei Templates v10.5.7 - Release Notes"
   },
   "cisa_kev_recent": [
     {
@@ -3692,31 +3692,31 @@
   },
   "hacking_news": [
     {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "pub_date": "Fri, 01 Jan 2027 17:00:00 +0530",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "pub_date": "Fri, 01 Jan 2027 16:50:28 +0530",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "pub_date": "Fri, 01 Jan 2027 16:02:44 +0530",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "pub_date": "Fri, 01 Jan 2027 12:32:29 +0530",
       "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "pub_date": "Fri, 01 Jan 2027 12:24:38 +0530",
-      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "pub_date": "Fri, 01 Jan 2027 11:17:13 +0530",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "pub_date": "Fri, 01 Jan 2027 07:33:26 +0530",
-      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
       "source": "The Hacker News"
     },
     {
