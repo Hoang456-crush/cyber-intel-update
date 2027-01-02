@@ -1,8 +1,8 @@
 {
-  "collected_at": "2027-01-01T20:38:57.568412+00:00",
+  "collected_at": "2027-01-02T07:26:23.915697+00:00",
   "summary_counts": {
     "cisa_kev_count": 8,
-    "nuclei_cves_count": 5,
+    "nuclei_cves_count": 0,
     "hackerone_disclosures_count": 60,
     "hackerone_newest_count": 10,
     "hackerone_popular_count": 50,
@@ -10,45 +10,9 @@
     "yeswehack_articles_count": 2,
     "hacking_news_count": 7,
     "ai_security_news_count": 6,
-    "total_actionable_cves": 12
+    "total_actionable_cves": 8
   },
   "top_actionable_cves": [
-    {
-      "cve_id": "CVE-2026-156125",
-      "title": "Grokability Snipe-IT - Authentication Bypass (@KHikmet)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
-    },
-    {
-      "cve_id": "CVE-2026-108107",
-      "title": "PHPNuxBill - SQL Injection (@maulanawirawan)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
-    },
-    {
-      "cve_id": "CVE-2026-102738",
-      "title": "NPMplus - Path Traversal (@tommyquak)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
-    },
-    {
-      "cve_id": "CVE-2026-11964",
-      "title": "User Registration & Membership WordPress plugin - Authentication Bypass (@aleff-github)",
-      "severity": "CRITICAL",
-      "has_nuclei_template": true,
-      "is_in_kev": false,
-      "source": "Nuclei-Templates Release",
-      "actionability_score": 9
-    },
     {
       "cve_id": "CVE-2026-160777",
       "title": "Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -123,8 +87,8 @@
     }
   ],
   "nuclei_release": {
-    "tag": "v10.5.7",
-    "name": "Nuclei Templates v10.5.7 - Release Notes"
+    "tag": "",
+    "name": null
   },
   "cisa_kev_recent": [
     {
@@ -3692,6 +3656,13 @@
   },
   "hacking_news": [
     {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "pub_date": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "source": "The Hacker News"
+    },
+    {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "pub_date": "Fri, 01 Jan 2027 17:00:00 +0530",
@@ -3710,13 +3681,6 @@
       "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "pub_date": "Fri, 01 Jan 2027 16:02:44 +0530",
       "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "pub_date": "Fri, 01 Jan 2027 12:32:29 +0530",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
       "source": "The Hacker News"
     },
     {
@@ -3742,6 +3706,13 @@
     }
   ],
   "ai_security_news": [
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "pub_date": "2027-01-01T23:58:18+00:00",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're ",
+      "source": "Simon Willison AI Research"
+    },
     {
       "title": "Quoting Ben Collins",
       "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
@@ -3775,13 +3746,6 @@
       "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "pub_date": "2026-12-30T01:28:11+00:00",
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
-      "source": "Simon Willison AI Research"
-    },
-    {
-      "title": "Datasette video advent calendar retrospective",
-      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "pub_date": "2026-12-29T20:24:35+00:00",
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Usi",
       "source": "Simon Willison AI Research"
     }
   ]
